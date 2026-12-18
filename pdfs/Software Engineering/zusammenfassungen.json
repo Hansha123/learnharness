@@ -1,0 +1,129 @@
+{
+  "kapitel": {
+    "11": [
+      "Einordnung:\nDer Auftakt des Fachs beantwortet, warum es Software Engineering überhaupt braucht – und spannt damit den Rahmen für alles Folgende auf: Prozesse (Kapitel 12), Projektmanagement (Kapitel 13), Anforderungen (Kapitel 14) bis hin zu Qualität und Test (Kapitel 19–20).",
+      "Vom Problem zur Disziplin:\nAusgangspunkt ist die Softwarekrise der späten 1960er: Das technisch Mögliche wuchs schneller als die Fähigkeit, Software termin-, kosten- und qualitätsgerecht zu bauen. Die Antwort darauf ist Software Engineering als ingenieurmäßige Disziplin – Programmieren im Team, mit Methoden, Prozessen und Werkzeugen statt Einzelkunst. Dass [[Gescheiterte Projekte als Lehre|gescheiterte Projekte]] wie Ariane 5 oder der Mars Climate Orbiter an Spezifikation, Tests und Schnittstellen scheiterten – nicht am Programmieren –, belegt genau diesen Anspruch; die Mythen der Softwareentwicklung ('mehr Leute holen Verzug auf') räumen mit den verbreiteten Gegenannahmen auf.",
+      "Der lange Atem:\nDer Software-Lebenszyklus ordnet die Arbeit von der Anforderungsanalyse bis zur Außerbetriebnahme – und macht sichtbar, dass die Wartung (korrektiv, adaptiv, perfektiv, präventiv) den größten Kostenanteil trägt. Deshalb zielt [['Gute' Software (4 Eigenschaften)|gute Software]] nicht nur auf Korrektheit und Effizienz, sondern ausdrücklich auch auf Benutzbarkeit und Wartbarkeit.",
+      {
+        "merke": "Software Engineering = Beherrschung großer, langlebiger Software im Team. Weil die Wartung den Lebenszyklus dominiert, ist Wartbarkeit von Anfang an ein Qualitätsziel – nicht erst am Ende."
+      }
+    ],
+    "12": [
+      "Einordnung:\nNach dem Warum (Kapitel 11) das Wie im Großen: Ein Vorgehensmodell legt Tätigkeiten, Reihenfolge und Rollen der Entwicklung fest. Es bildet den Rahmen, den das Projektmanagement (Kapitel 13) füllt; die agilen Praktiken kehren später in Continuous Integration (Kapitel 21) wieder.",
+      "Die sequentielle Linie:\nDas Wasserfallmodell reiht die Phasen des Lebenszyklus streng hintereinander – planbar, aber starr und mit später Fehlererkennung. Das V-Modell behält diese Struktur, spiegelt aber jeder Entwicklungsphase eine Teststufe zu und verankert so früh die Unterscheidung Verifikation ('richtig gebaut?') vs. Validation ('das Richtige gebaut?'), die in Kapitel 20 wiederkehrt. Das Spiralmodell bricht die starre Abfolge auf: Es iteriert in Zyklen, die jeweils mit einer Risikoanalyse beginnen.",
+      "Erkenntnis vor Auslieferung:\nZur Klärung unsicherer Anforderungen dient ein horizontaler Prototyp (eine Schicht in der Breite, etwa nur die Oberfläche) oder ein vertikaler Prototyp (eine Funktion durch alle Schichten). Die Abgrenzung Inkrement vs. Prototyp ist zentral: Ein Inkrement ist auslieferbare Teilfunktionalität und bleibt im Produkt, ein Prototyp ist Erkenntniswerkzeug und oft Wegwerfware.",
+      "Die agile Linie:\nDas [[Agiles Manifest (4 Werte)|Agile Manifest]] verschiebt die Gewichte – Individuen, funktionierende Software, Kundenzusammenarbeit und Reaktion auf Veränderung vor Prozesse, Dokumentation, Verträge und Planbefolgung. Konkret wird das in Scrum (Rollen, Backlogs, Sprints), Extreme Programming (XP) mit Praktiken wie Pair Programming und testgetriebener Entwicklung, und Kanban, das ohne Iterationen über WIP-Limits den Fluss steuert; Lean Software Development liefert die Denkschule dahinter (Verschwendung vermeiden, spät entscheiden). Gute User Stories und Tasks folgen dabei INVEST / SMART.",
+      {
+        "merke": "Sequentiell (Wasserfall, V-Modell) = planbar, aber starr; agil (Scrum, XP, Kanban) = anpassungsfähig bei unsicheren Anforderungen. Die Wahl des Vorgehensmodells ist eine Risikoentscheidung, keine Glaubensfrage."
+      }
+    ],
+    "13": [
+      "Einordnung:\nDas Vorgehensmodell aus Kapitel 12 sagt, in welchen Schritten entwickelt wird – das Projektmanagement sorgt dafür, dass daraus ein steuerbares Vorhaben wird. Über Lastenheft und Pflichtenheft ist das Kapitel zugleich die Brücke zum Requirements Engineering (Kapitel 14).",
+      "Planen:\nEin Projekt ist ein einmaliges Vorhaben mit klarem Ziel, begrenzten Ressourcen und Risiko – deshalb braucht es die Managementfunktionen Planung, Organisation, Staffing, Leitung und Kontrolle. Vertraglich trennt Lastenheft vs. Pflichtenheft das WAS des Auftraggebers vom WIE des Auftragnehmers. Der Netzplan macht Vorgänge, Dauern und Vorgänger-Beziehungen explizit; kritischer Pfad heißt darin die längste pufferlose Kette – sie bestimmt die Mindestdauer des Projekts.",
+      "Steuern und Ehrlichkeit:\nFortschritt wird an einem Meilenstein messbar, weil er nur 0 % oder 100 % kennt, und an konkreten Lieferschritten – das Gegenmittel zum Fast-schon-fertig-Syndrom, bei dem die letzten 10 % endlos dauern. Brooks' Gesetz warnt vor dem Reflex, Verzug mit mehr Personal zu bekämpfen: Einarbeitung und Kommunikation machen das Projekt später statt früher – eine Schwäche, die auch das Chief Programming Team mit seinem Engpass am Chefprogrammierer illustriert.",
+      "Risiken:\nDas Risikomanagement läuft als Kreislauf aus Identifikation, Analyse (Wahrscheinlichkeit × Schaden), Planung und Überwachung; die Strategien reichen von vermeiden über vermindern und übertragen bis akzeptieren.",
+      {
+        "merke": "Kritischer Pfad = Mindestdauer. Meilensteine erzwingen ehrliche Fortschrittsmessung – und Brooks' Gesetz verbietet die Personal-Feuerwehr am Projektende."
+      }
+    ],
+    "14": [
+      "Einordnung:\nDie erste Phase des Lebenszyklus im Detail: Fehler bei den Anforderungen sind später am teuersten zu beheben. Was hier festgelegt wird, ist die Messlatte für den Entwurf (Kapitel 15–16) und für den Akzeptanztest (Kapitel 20) – und füllt inhaltlich das Lastenheft aus Kapitel 13.",
+      "Der Prozess:\nEine Anforderung (Requirement) ist eine dokumentierte Eigenschaft, die das System erfüllen muss; das Requirements Engineering macht daraus einen systematischen Prozess. Der RE-Prozess umfasst vier Aktivitäten: Ermittlung, Dokumentation, Prüfung & Abstimmung und Verwaltung. Bei der Ermittlung ergänzen sich die Zugänge stakeholder-basiert (über Beteiligte und Rollen) und szenario-basiert (über konkrete Abläufe) – wobei Use Case vs. Szenario die Abstraktionsebenen trennt: Der Use Case bündelt alle Abläufe zu einem Ziel, das Szenario ist ein einzelner, konkreter Ablauf davon.",
+      "Was Anforderungen taugen:\nDie Grundsortierung ist funktional vs. nicht-funktional – WAS das System tut gegenüber WIE GUT es das tut. Qualitätsmaßstab je Anforderung ist die Überprüfbarkeit ('Antwortzeit < 2 s' statt 'schnell'); für ganze Dokumente definieren die IEEE-Std-830-Kriterien, was gute Anforderungen ausmacht (eindeutig, vollständig, konsistent, verifizierbar, nachvollziehbar). Das Volere-Template gießt das in eine Schablone mit Begründung, Fit-Kriterium und Priorität.",
+      {
+        "merke": "Funktional = Funktion, nicht-funktional = Qualität. Jede Anforderung muss überprüfbar sein – sonst lässt sich weder Entwurf noch Abnahme daran messen."
+      }
+    ],
+    "15": [
+      "Einordnung:\nVon den Anforderungen (Kapitel 14) zum objektorientierten Entwurf im Kleinen: Responsibility-Driven Design (RDD) beantwortet, wie aus einer Spezifikation Klassen werden. Die Architektur (Kapitel 16) macht dasselbe im Großen, UML (Kapitel 17) liefert die Notation – und das Prinzip 'eine Klasse, eine Verantwortung' kehrt in SOLID (Kapitel 23) als SRP wieder.",
+      "Die Grundidee:\nRDD bestimmt Klassen nicht über ihre Daten, sondern über ihre Verantwortlichkeit (Responsibility) – das, was eine Klasse weiß oder tut. Die Klassenfindung startet mit einer Heuristik über der Spezifikation: Substantive sind Kandidaten für Klassen, Verben für Verantwortlichkeiten. Die Zuweisungsprinzipien (Pelrine's Laws) regeln dann die Verteilung: Verantwortung dorthin, wo das Wissen liegt; Verhalten und Daten zusammenhalten.",
+      "Zusammenspiel und Abstraktion:\nKeine Klasse erfüllt alles selbst – in einer Kollaboration bittet sie andere Objekte um Dienste. Was eine Klasse dabei nach außen anbietet, ist ihr Protokoll (ihre Schnittstelle); gemeinsame Verantwortlichkeiten mehrerer Klassen wandern in eine abstrakte Klasse ('is-a'). Als Entwurfswerkzeug halten CRC-Karten (Class–Responsibility–Collaboration) genau diese drei Dinge fest – bewusst einfach, weil Entwurf iteratives Bewerten und Überarbeiten ist, kein Ausrechnen.",
+      {
+        "merke": "Substantive → Klassen, Verben → Verantwortlichkeiten, Zusammenspiel → Kollaborationen. Entwurf ist iterativ: verteilen, bewerten, umverteilen."
+      }
+    ],
+    "16": [
+      "Einordnung:\nNach dem Entwurf im Kleinen (Kapitel 15) die Struktur im Großen: Die Softwarearchitektur legt Komponenten, Beziehungen und Leitprinzipien fest, bevor das Design Klassen und Algorithmen verfeinert. Ihre Leitgröße Kopplung & Kohäsion wird in Kapitel 19 zum Qualitätsmaß; Microservices schlagen den Bogen zu DevOps und CI/CD (Kapitel 21).",
+      "Bausteine und Stile:\nDie Struktureinheiten skalieren vom Subsystem über Module bis zu austauschbaren Komponenten. Wiederkehrende Grundmuster heißen Architektur-Stil: Die Schichtenarchitektur erlaubt jeder Schicht nur den Blick nach unten (Austauschbarkeit, klare Abhängigkeiten), Client-Server zentralisiert Dienste (und schafft damit Engpass und Single Point of Failure), Pipes-and-Filters verkettet Verarbeitungsschritte wie eine Unix-Pipeline, und Model-View-Controller (MVC) trennt Daten, Darstellung und Steuerung für mehrere Sichten auf dieselben Daten. Microservices zerlegen die Anwendung schließlich in unabhängig deploybare Dienste – gezielte Skalierung gegen verteilte Komplexität.",
+      "Bewerten und kommunizieren:\nWas einen Stil gut macht, misst sich an Kopplung & Kohäsion: wenig Abhängigkeit zwischen den Bausteinen, Zusammengehöriges beieinander. Zum Kommunizieren der Architektur staffelt das C4-Modell vier Zoomstufen vom Systemkontext bis hinunter zur Code-Ebene.",
+      {
+        "merke": "Architektur = Struktur im Großen. Jeder Stil beantwortet dieselbe Frage anders: Wie halte ich Kopplung niedrig und Kohäsion hoch? Microservices lösen Skalierung – zum Preis verteilter Komplexität."
+      }
+    ],
+    "17": [
+      "Einordnung:\nUML ist die Notation für die Entwürfe der beiden Vorkapitel: Was RDD (Kapitel 15) und Architektur (Kapitel 16) erarbeiten, wird hier standardisiert gezeichnet und im Team kommunizierbar. Das Use-Case-Diagramm greift zudem direkt die Use Cases aus dem Requirements Engineering (Kapitel 14) auf.",
+      "Struktur:\nDas Klassendiagramm ist das Arbeitspferd: Klassen mit Attributen und Operationen, verbunden über Beziehungen mit steigender Bindungsstärke – die allgemeine Assoziation, dann Aggregation vs. Komposition ('hat-ein' mit unabhängigen Teilen gegenüber existenzabhängigen Teilen; leere vs. gefüllte Raute), schließlich die Generalisierung (Vererbung) als 'is-a'. Die Multiplizität (1, 0..1, \\*, 1..\\*) beziffert, wie viele Objekte beteiligt sind.",
+      "Verhalten:\nDrei Diagramme decken die Dynamik ab: Das Use-Case-Diagramm zeigt Akteure und Systemfunktionen aus Nutzersicht, das Sequenzdiagramm den zeitlichen Nachrichtenaustausch zwischen konkreten Objekten (deshalb stehen dort Objekte, keine Klassen), das Zustandsdiagramm (Statechart) Zustände und Übergänge eines einzelnen Objekts.",
+      "Lesart:\nDasselbe Diagramm kann dabei Verschiedenes bedeuten – die drei Perspektiven unterscheiden konzeptionelle Fachmodelle, Spezifikation von Schnittstellen und Implementierungsnähe.",
+      {
+        "merke": "Struktur: Klassendiagramm mit Assoziation < Aggregation < Komposition < Vererbung. Verhalten: Use Case (Außensicht), Sequenz (Nachrichtenfluss), Zustand (Objektleben). Immer klären, in welcher Perspektive gelesen wird."
+      }
+    ],
+    "18": [
+      "Einordnung:\nKonserviertes Entwurfswissen: Ein Design Pattern ist eine bewährte Lösungsschablone für ein wiederkehrendes Problem – notiert in der UML aus Kapitel 17, getragen von denselben Zielen wie RDD (Kapitel 15). Die Prinzipien hinter Patterns münden direkt in SOLID (Kapitel 23); Anti-Patterns sind das Gegenstück zu den Code Smells der Qualitätslehre (Kapitel 19).",
+      "Ordnung im Katalog:\nDie GoF-Klassifikation sortiert Muster in Erzeugungs-, Struktur- und Verhaltensmuster. Aus den Strukturmustern zeigt der Adapter, wie eine vorhandene Schnittstelle in die erwartete übersetzt wird, und der Decorator, wie Objekte zur Laufzeit Funktionalität dazugewinnen – flexibler als Vererbung, weil frei kombinierbar. Bei den Verhaltensmustern entkoppelt der Observer Subjekt und Abhängige (1:n-Benachrichtigung, Publish/Subscribe), kapselt der Iterator das Durchlaufen einer Sammlung ohne Blick auf ihre Interna, und trennt der Visitor Operationen von der Objektstruktur – neue Operationen leicht, neue Elementtypen schwer.",
+      "Der rote Faden:\nAlle Muster folgen den Prinzipien hinter Patterns: gegen Schnittstellen programmieren, Komposition vor Vererbung, das Veränderliche kapseln. Die Kehrseite beschreibt das Anti-Pattern – eine verbreitete, aber schlechte Lösung samt Ausweg, prototypisch The Blob (God Class): eine Klasse zieht alle Verantwortung an sich und verletzt damit genau die Verantwortungsverteilung aus Kapitel 15.",
+      {
+        "merke": "Patterns kapseln das Veränderliche und bevorzugen Komposition vor Vererbung. Wer die GoF-Kategorie eines Musters kennt, kennt schon die halbe Absicht."
+      }
+    ],
+    "19": [
+      "Einordnung:\nDieses Kapitel definiert, was die Kapitel davor anstreben und die Kapitel danach prüfen: Qualität. Es holt Kopplung und Kohäsion aus der Architektur (Kapitel 16) als Maßstab zurück, kündigt SOLID (Kapitel 23) als konstruktives Gegenstück an – und das Testen (Kapitel 20) liefert anschließend die analytische Prüfung.",
+      "Zwei Sichten auf Qualität:\nInterne vs. externe Qualität trennt, was der Nutzer wahrnimmt (Korrektheit, Benutzbarkeit, Effizienz), von dem, was Entwickler sehen (Lesbarkeit, Modularität, Wartbarkeit) – wobei die interne Qualität die externe langfristig erst ermöglicht.",
+      "Maßstäbe für Struktur:\nDas Begriffspaar der Stunde: Kopplung (Abhängigkeit zwischen Modulen, möglichst gering) und Kohäsion (Zusammenhalt innerhalb eines Moduls, möglichst hoch). Die 5 Kriterien für modulares Design konkretisieren das – Zerlegbarkeit, Kombinierbarkeit, Verständlichkeit, Stetigkeit, Schutz –, wobei Modular Continuity verlangt, dass kleine Anforderungsänderungen nur wenige Module berühren. SOLID bündelt dieselben Ziele als Prinzipienkatalog.",
+      "Messen und riechen:\nSoftware-Metriken (Codezeilen, zyklomatische Komplexität) machen Qualität zählbar, bleiben aber Indizien; ein Code Smell – lange Methode, Duplikate, Riesenklasse – ist der Hinweis auf das tieferliegende Designproblem, das dahinter steckt.",
+      {
+        "merke": "Geringe Kopplung, hohe Kohäsion – daran hängt fast alles. Metriken liefern Indizien, keine Urteile; Smells zeigen, wo das Design nachgeben wird."
+      }
+    ],
+    "20": [
+      "Einordnung:\nNachdem Kapitel 19 Softwarequalität als Ziel definiert hat, liefert dieses Kapitel das wichtigste analytische Mittel dazu: das systematische Testen. Kapitel 21 automatisiert es anschließend in CI/CD-Pipelines, und über den Akzeptanztest reicht der Bogen zurück zum Requirements Engineering (Kapitel 14) – geprüft wird am Ende gegen das, was dort festgelegt wurde.",
+      "Der Rahmen:\nZiel und Grenze des Testens stecken den Anspruch ab: Testen soll Fehler aufdecken, kann aber nur ihre Anwesenheit zeigen, nie ihre Abwesenheit beweisen. Daraus folgt die Kernfrage des Kapitels: Wie wählt man aus praktisch unendlich vielen Eingaben die aussagekräftigsten Testfälle?",
+      "Zwei Blickrichtungen:\nBlack-Box vs. White-Box beantworten diese Frage von zwei Seiten. Die Black-Box-Sicht testet gegen die Spezifikation und wird durch Äquivalenzklassen & Grenzwerte systematisch: gleichartige Eingaben zu Klassen bündeln, Repräsentanten und vor allem die Ränder prüfen. Die White-Box-Sicht nutzt die Codestruktur selbst; wie gründlich sie ihn durchläuft, misst die Überdeckung – von C0 (Anweisungen) über C1 (Zweige) bis zur praktisch unerreichbaren Pfadüberdeckung.",
+      "Vom Baustein zum System:\nDie Teststufen wenden dieselben Techniken auf wachsender Ebene an – vom Unit-Test über den Integrationstest bis zu System-Test und Akzeptanztest. Quer dazu liegen die Praktiken: Test-Driven Development macht den Test zum Ausgangspunkt des Entwurfs (Red–Green–Refactor), der Regressionstest sichert jede Änderung gegen wieder eingeschleppte Fehler ab, und das Code Review ergänzt als statische Prüfung, was dynamisches Testen nicht sieht – Stil, Design und nie ausgeführte Programmpfade.",
+      {
+        "merke": "Verifikation vs. Validation verklammert alles: Verifikation prüft gegen die Spezifikation ('richtig gebaut?'), Validation gegen den Kundennutzen ('das Richtige gebaut?'). Und: Testen weist Fehler nach, nie deren Abwesenheit."
+      }
+    ],
+    "21": [
+      "Einordnung:\nWas Kapitel 20 manuell prüft, wird hier automatisiert und bis in die Produktion verlängert. Die Wurzeln liegen im agilen Kapitel 12 (XP forderte Continuous Integration zuerst); die Git-Praxis dazu liefert Kapitel 24.",
+      "Die Kultur:\nDevOps verzahnt Entwicklung und Betrieb, weil 'Code schreiben' und 'stabil betreiben' sonst gegeneinander arbeiten. Auf Code-Ebene entspricht dem Trunk Based Development: alle nah am Hauptzweig, unfertige Features hinter Toggles statt in langlebigen Branches.",
+      "Die Stufenleiter:\nDrei aufeinander aufbauende Stufen der Automatisierung: Continuous Integration (CI) integriert und testet jede Änderung sofort – kein Integrationsstau, frühe Fehler. Continuous Delivery (CD) hält über die Pipeline jederzeit einen auslieferbaren Stand bereit, die Freigabe bleibt manuell. Continuous Deployment entfernt auch diesen letzten Schritt: Jede grüne Änderung geht automatisch live. Das Rückgrat ist die CI/CD-Pipeline (Checkout → Build → Test → Paketieren → Deployment) mit der Regel 'stop the line' bei Rot.",
+      "Die Technik darunter:\nReproduzierbarkeit liefern Docker – Container teilen sich den Betriebssystemkern des Hosts und sind darum leichter als VMs – mit den Docker-Kernkonzepten Dockerfile → Image → Container (verteilt über eine Registry) sowie Infrastructure as Code (IaC), das die Infrastruktur selbst deklarativ und versioniert beschreibt.",
+      {
+        "merke": "CI integriert ständig, CD kann jederzeit liefern, Continuous Deployment liefert tatsächlich. Container und IaC machen Deployments reproduzierbar."
+      }
+    ],
+    "22": [
+      "Einordnung:\nQualität (Kapitel 19–20) um die Dimension Sicherheit erweitert – und zwar von Anfang an, nicht als Nachrüstung. Das Kapitel greift die SQL-Injection aus der Datenbank-Programmierung wieder auf und ergänzt das Testen um eigene Security-Tests.",
+      "Ziele und Bedrohungen:\nDie CIA-Triade setzt die Schutzziele: Vertraulichkeit, Integrität, Verfügbarkeit. Welche Risiken real dominieren, katalogisiert die OWASP Top Ten – darunter die Klassiker des Kapitels: IDOR (manipulierbare Objektreferenzen ohne serverseitige Berechtigungsprüfung), Cross-Site-Scripting (XSS) (eingeschleuster Skriptcode, der im Browser anderer läuft) und die Race Condition, bei der die zeitliche Reihenfolge nebenläufiger Zugriffe über das Ergebnis entscheidet (TOCTOU).",
+      "Gegenmaßnahmen auf drei Ebenen:\nSystematisch beginnt Sicherheit beim Threat Modeling (etwa mit STRIDE) auf Anforderungs- und Designebene. Auf Implementierungsebene gelten die Secure Coding Principles – Least Privilege, Defense in Depth, Fail Secure, niemals Eingaben vertrauen – und ihre wichtigste Konsequenz: die serverseitige Input-Validation, denn Client-Prüfungen sind bloße Höflichkeit. Geprüft wird das Ganze durch Security-Tests: SAST auf dem Quellcode, DAST am laufenden System, Penetrationstests als gezielter Angriff.",
+      {
+        "merke": "Schutzziele C-I-A; Eingaben immer serverseitig validieren; Sicherheit gehört in Anforderungen, Design und Code – nicht ans Ende der Pipeline."
+      }
+    ],
+    "23": [
+      "Einordnung:\nDie in Kapitel 19 angekündigte Vertiefung: SOLID bündelt fünf Prinzipien für wartbares OO-Design. Sie führen Fäden aus dem ganzen Kurs zusammen – die Verantwortlichkeiten aus RDD (Kapitel 15), die Substituierbarkeit aus der Typhierarchie und die Pattern-Prinzipien aus Kapitel 18.",
+      "Die fünf Prinzipien im Zusammenhang:\nSingle Responsibility (SRP) ist RDD in Reinform: eine Klasse, ein Grund zur Änderung – das [[Beispiel SRP-Verstoß|Standardbeispiel dagegen]] ist die Abbuchungsklasse, die nebenbei mailt und loggt. Open-Closed (OCP) verlangt Erweiterung statt Eingriff: Wachsende if/else-Ketten für Preisstufen sind das [[Beispiel OCP-Verstoß|Lehrbuch-Gegenbeispiel]], Polymorphie bzw. Strategy der Ausweg. Liskov Substitution (LSP) sichert, dass Untertypen die Zusicherungen des Obertyps einhalten – ein überschriebenes getPreis() mit überraschendem Wert ist [[Beispiel LSP-Verstoß|die typische Verletzung]] im Kleinen. Interface Segregation (ISP) zerlegt fette Schnittstellen, damit Clients nur kennen, was sie nutzen; Dependency Inversion (DIP) dreht die Abhängigkeiten: beide Seiten hängen von Abstraktionen ab, nicht Höheres von Details.",
+      "Der gemeinsame Nenner:\nAlle fünf zielen auf dasselbe wie Kapitel 19: geringe Kopplung, hohe Kohäsion, Änderbarkeit. SRP erhöht Kohäsion, ISP und DIP senken Kopplung, OCP und LSP schützen bestehenden Code vor Änderungsfolgen.",
+      {
+        "merke": "SOLID = SRP, OCP, LSP, ISP, DIP. Merkhilfe über die Wirkung: Kohäsion rauf (SRP), Kopplung runter (ISP, DIP), Bestehendes schützen (OCP, LSP)."
+      }
+    ],
+    "24": [
+      "Einordnung:\nDer Praxis-Abschluss des Fachs macht zwei Dauerwerkzeuge konkret: Git als Fundament der Zusammenarbeit (und Voraussetzung für Trunk Based Development und die Pipeline aus Kapitel 21) sowie Spring Boot, in dem die Schichtenarchitektur aus Kapitel 16 als Controller–Service–Repository wieder auftaucht.",
+      "Git:\nGit verwaltet verteilt Snapshots: Jeder Klon trägt die volle Historie, ein Commit ist ein Snapshot mit Hash, Autor und Vorgänger-Verweis. Die Git-Grundbefehle (add, commit, status, push, pull) decken den Alltag ab; ein Branch eröffnet parallele Entwicklung, und die Branching-Strategie (Trunk-Based, Feature-Branches, Git Flow) entscheidet, wie viel Parallelität das Team zulässt. Beim Zusammenführen trennt Merge vs. Rebase verzweigte von linearer Historie; zum Korrigieren setzen git restore (Arbeitskopie/Staging) und git revert (Gegen-Commit, historiensicher) an unterschiedlichen Stellen an.",
+      "Spring Boot und REST:\nSpring Boot startet eigenständige Anwendungen mit Autokonfiguration; die zentralen Spring-Annotationen (@RestController, @Service, @Repository, @Autowired, @Entity) markieren die Schichten und verdrahten sie per Dependency Injection. Nach außen spricht die API REST / HTTP-Methoden: GET liest, POST erzeugt, PUT ersetzt idempotent, DELETE löscht. Ein Data Transfer Object (DTO) entkoppelt dabei die interne Entität von der nach außen sichtbaren Darstellung.",
+      {
+        "merke": "Git denkt in Snapshots (Commits), nicht in Diffs. In der Spring-API gilt die Schichtenregel Controller–Service–Repository; bei REST ist PUT idempotent, POST nicht."
+      }
+    ]
+  },
+  "geprueft": {
+    "20": {
+      "am": "2026-07-22",
+      "gegen": "WS25/26",
+      "status": "ok"
+    }
+  }
+}

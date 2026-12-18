@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<head>
+  <title>My Counter</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .counter {
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+	  font-size: 24px;
+	  font-weight: bold;
+    }
+
+    button {
+      padding: 6px;
+	  margin-left: 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to My Webpage!</h1>
+
+  <p>Click the button to increment the counter</p>
+
+  <div class="counter">
+    <p id="value">0</p>
+    <button onclick="incrementX()">+</button>
+  </div>
+
+  <script>
+    let x = 0;
+
+    function incrementX() {
+      x++;
+      document.getElementById("value").textContent = x;
+    }
+  </script>
+
+</body>
+</html>

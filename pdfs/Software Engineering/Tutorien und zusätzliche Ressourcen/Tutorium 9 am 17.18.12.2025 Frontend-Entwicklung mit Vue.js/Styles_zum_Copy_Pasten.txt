@@ -1,0 +1,126 @@
+--------------------------------------------------------------------------------------------------
+/* Kosmetische Anpassungen fuer startPage.vue: */
+    .page {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .form {
+        font-family: 'Trebuchet MS';
+        display: flex;
+        flex-direction: column;
+        padding-left: 60px;
+        padding-right: 60px;
+        background: #98d4ff;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-family: 'Trebuchet MS';
+    }
+
+    p {
+        font-family: 'Trebuchet MS';
+        font-weight: 600;
+        color: #064 25a;
+        font-size: 16px;
+        margin-top: 10px;
+        margin-bottom: 2px;
+    }
+
+    input {
+        background: #fbfbff;
+        padding: 4px;
+        border-radius: 4px;
+        outline: none;
+    }
+
+    button {
+        margin: 15px;
+        background: #0b6cb3;
+        color: #fff;
+        border: none;
+        padding: 4px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: 700;
+    }
+	
+-------------------------------------------------
+/* Kosmetische Anpassungen fuer gamePage.vue: */
+
+	.game-page {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+    .game-controls button {
+        background: #005ea2;
+        color: white;
+        font-family: 'Trebuchet MS';
+        font-size: 20px;
+        border: none;
+        padding: 10px;
+        margin: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    .game-controls button:hover {
+        transform: scale(1.1);
+    }
+
+    
+    h1 {
+        font-family: 'Trebuchet MS';
+        margin-top: 30px;
+        margin-bottom: 0px;
+        font-weight: 700;
+        color: #023a5f;
+    }
+
+    h2 {
+        font-family: 'Trebuchet MS';
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+	
+	
+--------------------------------------------------------------------------------------------------
+/* Kosmetische Anpassungen fuer GameBoard.vue: */
+
+	.chip.empty { background: white; }
+    .chip.yellow { background: #ffd700}
+    .chip.red { background: #ff4444}
+
+    .chip {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+
+    .game-board {
+        display: flex;
+        background: #0066cc;
+        padding: 8px;
+        border-radius: 8px;
+    }
+	
+    .chip.empty:hover {
+        transform: scale(1.05);
+        background: #e6e6e6;
+    }
+
+    .cell {
+        width: 46px;
+        height: 46px;
+        background: #ffffff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 4px;
+    }

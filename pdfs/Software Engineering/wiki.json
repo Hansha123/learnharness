@@ -1,0 +1,3559 @@
+{
+  "eintraege": {
+    "software-engineering": {
+      "titel": "Software Engineering",
+      "aliase": [
+        "Softwaretechnik"
+      ],
+      "inhalt": [
+        "Ingenieurmäßige Disziplin, die sich mit allen Aspekten der Softwareproduktion befasst – nicht nur dem Programmieren, sondern dem gesamten Softwarelebenszyklus. Der Begriff wurde auf der NATO-Konferenz 1968 als Reaktion auf die Softwarekrise geprägt.",
+        "Definitionen (Auswahl):",
+        "- 'state of the art of developing quality software on time and within budget' (Qualität + Ressourcenbeschränkung)",
+        "- 'multi-person construction of multi-version software' (Parnas: Teamwork; Änderung ist der Normalfall)",
+        "- 'engineering discipline concerned with all aspects of software production' (Sommerville)",
+        {
+          "merke": "Abgrenzung: Informatik = Theorie/Grundlagen von Computersystemen; Software Engineering = praktische Entwicklung und Auslieferung guter Software."
+        },
+        {
+          "hinweis": "Quelle: Einführung und Motivation (Kapitel 11)"
+        }
+      ]
+    },
+    "softwarekrise": {
+      "titel": "Softwarekrise",
+      "aliase": [],
+      "inhalt": [
+        "Begriff für die ab den 1960ern erkannte Diskrepanz zwischen den wachsenden Anforderungen an Software und der Fähigkeit, sie zuverlässig sowie termin- und budgetgerecht zu erstellen. Projekte wurden zu groß und komplex, um 'einfach drauflos' zu programmieren.",
+        "Symptome: über Budget/Zeit, schlechte Qualität, schwer wartbarer Code, nie ausgelieferte Software.",
+        {
+          "merke": "Als Antwort wurde 1968 auf der NATO-Konferenz der Begriff 'Software Engineering' geprägt: Softwareentwicklung in Anlehnung an eine Ingenieursdisziplin."
+        },
+        {
+          "hinweis": "Quelle: Einführung und Motivation (Kapitel 11)"
+        }
+      ]
+    },
+    "software-lebenszyklus": {
+      "titel": "Software-Lebenszyklus",
+      "aliase": [
+        "Softwarelebenszyklus"
+      ],
+      "inhalt": [
+        "Die Phasen, die eine Software von der Idee bis zum Betrieb durchläuft. Software Engineering deckt alle diese Phasen ab, nicht nur die Implementierung.",
+        {
+          "schritte": [
+            "Requirements Engineering: funktionale und nicht-funktionale Anforderungen klären",
+            "Prozesse: Zusammenarbeit und Projekt strukturieren",
+            "Design: Struktur/Architektur entwerfen",
+            "Implementierung: wartbaren, verständlichen Code schreiben",
+            "Testen und Ausliefern: Fehler finden, automatisiert testen/deployen",
+            "Wartung: im Betrieb anpassen und verbessern"
+          ]
+        },
+        {
+          "merke": "Änderung ist der Normalfall – erfolgreiche Systeme entwickeln sich ständig weiter."
+        },
+        {
+          "hinweis": "Quelle: Einführung und Motivation (Kapitel 11)"
+        }
+      ]
+    },
+    "wartung": {
+      "titel": "Wartung",
+      "aliase": [
+        "Maintenance",
+        "Wartbarkeit"
+      ],
+      "inhalt": [
+        "Letzte und oft längste Phase des Software-Lebenszyklus: Anpassung und Verbesserung der Software im Produktivbetrieb. Wartbarkeit (Maintainable) ist eine der vier Eigenschaften guter Software.",
+        "Typische Arten:",
+        "- korrektiv: Fehler beheben",
+        "- adaptiv: an neue Umgebung/Anforderungen anpassen",
+        "- perfektiv: Funktionalität/Qualität verbessern",
+        {
+          "merke": "Da Änderung der Normalfall ist, sind Wartbarkeit, Modularität und 'design for change' zentrale Ziele; schwer wartbarer Code ist ein häufiger Grund für gescheiterte Projekte."
+        },
+        {
+          "hinweis": "Quelle: Einführung und Motivation (Kapitel 11)"
+        }
+      ]
+    },
+    "gute-software-4-eigenschaften": {
+      "titel": "'Gute' Software (4 Eigenschaften)",
+      "aliase": [],
+      "inhalt": [
+        "Vier Kerneigenschaften guter Software (nach Sommerville):",
+        {
+          "tabelle": [
+            [
+              "Eigenschaft",
+              "Bedeutung"
+            ],
+            [
+              "Maintainable",
+              "wartbar – an geänderte Anforderungen anpassbar"
+            ],
+            [
+              "Dependable / Reliable",
+              "zuverlässig und verfügbar"
+            ],
+            [
+              "Efficient",
+              "effizient (Ressourcen, Performance)"
+            ],
+            [
+              "Usable",
+              "nutzbar/anwendbar für die Zielgruppe"
+            ]
+          ]
+        },
+        {
+          "merke": "Schlüsselfaktoren für Erfolg sind Anpassbarkeit, Wartbarkeit und Modularität – über reine Schnelligkeit und Hacks hinaus."
+        },
+        {
+          "hinweis": "Quelle: Einführung und Motivation (Kapitel 11)"
+        }
+      ]
+    },
+    "mythen-der-softwareentwicklung": {
+      "titel": "Mythen der Softwareentwicklung",
+      "aliase": [],
+      "inhalt": [
+        "Verbreitete Fehlvorstellungen über Softwareentwicklung – und was tatsächlich gilt:",
+        {
+          "tabelle": [
+            [
+              "Mythos",
+              "Realität"
+            ],
+            [
+              "SW-Entwicklung ist nur Coden",
+              "Teamwork und Kommunikation sind erfolgskritisch"
+            ],
+            [
+              "Man arbeitet allein",
+              "Verständnis der Nutzerbedürfnisse ist unumgänglich"
+            ],
+            [
+              "Kunden wissen schon, was sie wollen",
+              "Anforderungen sind unklar/ändern sich; Code-Qualität vor Hacks"
+            ]
+          ]
+        },
+        {
+          "merke": "Anpassbarkeit, Wartbarkeit und Modularität sind die Schlüsselfaktoren – nicht reine Programmiergeschwindigkeit."
+        },
+        {
+          "hinweis": "Quelle: Einführung und Motivation (Kapitel 11)"
+        }
+      ]
+    },
+    "gescheiterte-projekte-als-lehre": {
+      "titel": "Gescheiterte Projekte als Lehre",
+      "aliase": [],
+      "inhalt": [
+        "Bekannte Software-Katastrophen zeigen, warum sorgfältiges Software Engineering nötig ist – meist scheitern Projekte an Prozess-/Qualitätsmängeln, nicht an fehlender Programmierfähigkeit.",
+        {
+          "tabelle": [
+            [
+              "Fall",
+              "Ursache"
+            ],
+            [
+              "Ariane 5 (1996)",
+              "ungeprüfte Wiederverwendung von Ariane-4-Code für neue Spezifikation"
+            ],
+            [
+              "Therac-25",
+              "ein einzelner Entwickler, kaum Tests → tödliche Strahlendosis"
+            ],
+            [
+              "Mars Climate Orbiter (1999)",
+              "Einheitenfehler (metrisch vs. US)"
+            ],
+            [
+              "Boeing 737 MAX",
+              "MCAS abhängig von einem einzigen Sensor; 346 Tote"
+            ],
+            [
+              "CrowdStrike (2024)",
+              "ungetestetes Update weltweit ausgerollt"
+            ]
+          ]
+        },
+        {
+          "merke": "Projekte scheitern an Budget/Zeit, falschem/schlechtem Produkt und mangelnder Wartbarkeit – nicht an 'fehlenden 10x-Programmierern' oder falschen UML-Diagrammen."
+        },
+        {
+          "hinweis": "Quelle: Einführung und Motivation (Kapitel 11)"
+        }
+      ]
+    },
+    "vorgehensmodell": {
+      "titel": "Vorgehensmodell",
+      "aliase": [
+        "Vorgehensmodelle",
+        "Prozessmodell"
+      ],
+      "inhalt": [
+        "Ein Vorgehensmodell beschreibt, wie, wann und welche Tätigkeiten (Phasen des Lebenszyklus) der Softwareentwicklung ausgeführt werden. Statt 'Brute Force' (einfach drauflosprogrammieren) gibt es strukturierte Modelle.",
+        {
+          "tabelle": [
+            [
+              "Klasse",
+              "Eignung"
+            ],
+            [
+              "sequenziell (Wasserfall, V-Modell)",
+              "große Teams, feste Anforderungen"
+            ],
+            [
+              "iterativ/inkrementell (Spiral, Unified Process)",
+              "schrittweise Annäherung, frühe Prototypen"
+            ],
+            [
+              "agil (Scrum, XP, Kanban)",
+              "kurze Releases, sich ändernde Anforderungen"
+            ]
+          ]
+        },
+        {
+          "merke": "Die Wahl hängt von Projekt-/Betriebsgröße und der Stabilität der Anforderungen ab."
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "wasserfallmodell": {
+      "titel": "Wasserfallmodell",
+      "aliase": [],
+      "inhalt": [
+        "Sequenzielles Vorgehensmodell: Die Phasen (Requirements, Analyse, Design, Implementierung, Testen, Wartung) werden nacheinander abgearbeitet; jede schließt mit Meilenstein und Dokumentation ab. Iteration nur zwischen zwei aufeinanderfolgenden Schritten; ein abgeschlossener Schritt dient als sicherer Rückgriff.",
+        "Vorteile:",
+        "- Dokumentation nach jeder Phase; klare Trennung von Phasen/Verantwortlichkeiten (analog zu Ingenieurprojekten)",
+        "Nachteile:",
+        "- starr; Reaktion auf geänderte Anforderungen schwierig (früh fixiert)",
+        "- späte Qualitätsprüfung, erster Prototyp sehr spät; in der Praxis oft unrealistisch",
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "v-modell": {
+      "titel": "V-Modell",
+      "aliase": [],
+      "inhalt": [
+        "Sequenzielles Modell, das die Entwicklungsphasen (linker Ast) den jeweiligen Testebenen (rechter Ast) gegenüberstellt. Jede Entwicklungsstufe soll Artefakte erzeugen, die Testmöglichkeiten schaffen.",
+        {
+          "tabelle": [
+            [
+              "Entwicklung",
+              "Ergebnis",
+              "zugehöriger Test"
+            ],
+            [
+              "Analyse",
+              "Anforderungen (Lastenheft)",
+              "Validierung (Acceptance Test)"
+            ],
+            [
+              "Produkt-Design",
+              "Grobspezifikation (Pflichtenheft)",
+              "Verifikation (Integrationstest)"
+            ],
+            [
+              "Feinentwurf/Implementierung",
+              "Feinspezifikation",
+              "Verifikation (Unit-Test)"
+            ]
+          ]
+        },
+        {
+          "merke": "Validierung: 'Bauen wir das richtige Produkt?' (gegen Anforderungen). Verifikation: 'Bauen wir das Produkt richtig?' (gegen Spezifikation)."
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "prototyp-horizontal-vertikal": {
+      "titel": "Prototyp (horizontal/vertikal)",
+      "aliase": [
+        "horizontaler Prototyp",
+        "vertikaler Prototyp"
+      ],
+      "inhalt": [
+        "Ein Prototyp ist ein Programm zum Testen/Explorieren/Validieren von Hypothesen; er reduziert Risiken. Zwei Schnitt-Richtungen:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "horizontal",
+              "vertikal"
+            ],
+            [
+              "realisiert",
+              "alle Funktionen einer Ebene",
+              "Kernfunktionalität über alle Ebenen"
+            ],
+            [
+              "Zweck",
+              "Beziehungen zwischen Funktionen erkennen, Missverständnisse reduzieren",
+              "Machbarkeit/Effizienz, Aufwandsabschätzung (Pilotsystem)"
+            ]
+          ]
+        },
+        "Explorierende Prototypen (Wegwerf): UI-Prototyp (Nutzeranforderungen), Rapid (funktionale Anf.), experimental (technische Machbarkeit). Ein evolutionärer Prototyp reift dagegen zum Produkt.",
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "inkrement-vs-prototyp": {
+      "titel": "Inkrement vs. Prototyp",
+      "aliase": [
+        "Inkrement",
+        "inkrementelle Entwicklung"
+      ],
+      "inhalt": [
+        "Unterscheidung zweier Bausteine iterativer Entwicklung:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "Prototyp",
+              "Inkrement"
+            ],
+            [
+              "Zweck",
+              "Hypothesen zeigen/validieren",
+              "Funktionalität dauerhaft erweitern"
+            ],
+            [
+              "Qualität",
+              "oft ohne Qualitätskriterien",
+              "produktiv, getestet"
+            ],
+            [
+              "Schicksal",
+              "oft weggeworfen",
+              "bleibt Teil des Systems"
+            ]
+          ]
+        },
+        {
+          "merke": "Inkrementelle Entwicklung: mit Kernsystem beginnen, schrittweise erweitern; möglichst immer eine lauffähige Version haben, neue Funktionalität früh integrieren und gegen Nutzeranforderungen validieren."
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "spiralmodell": {
+      "titel": "Spiralmodell",
+      "aliase": [],
+      "inhalt": [
+        "Risiko-orientiertes, iteratives Vorgehensmodell: In jeder Windung werden Ziele bestimmt, Risiken identifiziert und beseitigt, entwickelt/getestet und die nächste Iteration geplant. Lässt sich das größte Risiko nicht beseitigen, gilt das Projekt als gescheitert.",
+        "- generisches Modell (kann z.B. zum Wasserfall werden)",
+        "- kombiniert Wasserfall mit Prototypen und iterativer Entwicklung; jede Aufgabe endet mit einem Prototyp",
+        "- erlaubt frühe Risikoerkennung; erfolgreich u.a. bei Microsoft, IBM, US-Militär",
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "agiles-manifest-4-werte": {
+      "titel": "Agiles Manifest (4 Werte)",
+      "aliase": [
+        "Agiles Manifest",
+        "Manifest der agilen Softwareentwicklung"
+      ],
+      "inhalt": [
+        "2001 formulierte Grundwerte agiler Softwareentwicklung. Jeweils gilt: die Dinge rechts sind wertvoll, die Dinge links werden höher gewichtet.",
+        {
+          "tabelle": [
+            [
+              "höher gewichtet",
+              "vor"
+            ],
+            [
+              "Individuen und Interaktionen",
+              "Prozessen und Werkzeugen"
+            ],
+            [
+              "funktionierende Software",
+              "umfassender Dokumentation"
+            ],
+            [
+              "Zusammenarbeit mit dem Kunden",
+              "Vertragsverhandlung"
+            ],
+            [
+              "Reagieren auf Veränderung",
+              "Befolgen eines Plans"
+            ]
+          ]
+        },
+        {
+          "merke": "Ergänzt durch 12 agile Prinzipien (frühe/häufige Auslieferung, Änderungen begrüßen, funktionierende Software als Fortschrittsmaß, ...)."
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "scrum": {
+      "titel": "Scrum",
+      "aliase": [],
+      "inhalt": [
+        "Agiles Management-Framework: Ein selbstorganisierendes Team setzt das Produkt in festen Iterationen (Sprints) um, die jeweils potenziell auslieferbaren Code liefern. Bringt 'Ordnung ins Chaos', schreibt aber keine konkreten Entwicklungspraktiken vor.",
+        "Rollen: Product Owner (priorisiert das Product Backlog), Team (5-10, selbstorganisierend), Scrum Master/Coach (verantwortlich für den Prozess).",
+        "Ablauf: Product Backlog → Sprint-Planung → Sprint mit Daily Scrum (15 min) → Sprint Review + Retrospektive.",
+        {
+          "merke": "Prinzipien: keine Projektleitung, Pull-Prinzip, feste TimeBox, immer 'shippable' Ergebnis. Schätzungen (Velocity) werden in jedem Sprint angepasst."
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "extreme-programming-xp": {
+      "titel": "Extreme Programming (XP)",
+      "aliase": [
+        "XP",
+        "Extreme Programming"
+      ],
+      "inhalt": [
+        "Agile Entwicklungsmethode: eine Menge eng verzahnter Praktiken für qualitativ hochwertige Software. Iterativ, getrieben durch User Stories, mit 'simple design' und 'test first'.",
+        "Kernpraktiken:",
+        "- Test-Driven Development, fortlaufende Integration (CI), Refactoring",
+        "- Pair Programming, gemeinsames Code-Eigentum, Coding Conventions",
+        "- kurze Release-Schritte, Planungsspiel/User Stories, Kunde vor Ort",
+        {
+          "achtung": "Nur für kleine bis mittlere Teams (bis ~15); erfordert hochqualifizierte Leute; die Praktiken sind stark verkettet ('Alles oder Nichts')."
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "kanban": {
+      "titel": "Kanban",
+      "aliase": [],
+      "inhalt": [
+        "Agile Methode (jap. 'Hinweistafel') zum visuellen Prozessmanagement, aus der Toyota-'Just-in-Time'-Produktion. Ziel: laufende Arbeit (Work in Progress) minimieren und den Fluss optimieren.",
+        "Kernpraktiken:",
+        "- Visualisieren: gemeinsames Kanban-Board mit Spalten je Prozessschritt",
+        "- WIP-Limits je Spalte; Pull-Prinzip (Item aus voriger Spalte ziehen)",
+        "- Flow managen (Durchlaufzeit messen, Flaschenhälse finden); explizite Regeln; Feedback-Loops",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "Scrum",
+              "Kanban"
+            ],
+            [
+              "Rollen",
+              "fest (PO, Master)",
+              "keine vorgeschrieben"
+            ],
+            [
+              "Board",
+              "neu je Sprint",
+              "dauerhaft"
+            ],
+            [
+              "Lieferung",
+              "Sprint",
+              "Durchlaufzeit des Tickets"
+            ],
+            [
+              "Metrik",
+              "Velocity",
+              "Lead/Cycle Time"
+            ]
+          ]
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "invest-smart": {
+      "titel": "INVEST / SMART",
+      "aliase": [
+        "INVEST",
+        "SMART"
+      ],
+      "inhalt": [
+        "Zwei Akronym-Checklisten in Scrum/agil: INVEST für gute User Stories (Anforderungen), SMART für die daraus abgeleiteten Tasks.",
+        {
+          "tabelle": [
+            [
+              "INVEST (User Story)",
+              "SMART (Task)"
+            ],
+            [
+              "Independent",
+              "Specific"
+            ],
+            [
+              "Negotiable",
+              "Measurable"
+            ],
+            [
+              "Valuable",
+              "Achievable"
+            ],
+            [
+              "Estimable",
+              "Relevant"
+            ],
+            [
+              "Small",
+              "Time-boxed"
+            ],
+            [
+              "Testable",
+              "—"
+            ]
+          ]
+        },
+        {
+          "merke": "User Stories beschreiben Wer/Was/Warum einer Anforderung in einfacher Sprache; Tasks werden daraus konkret und im Sprint lösbar abgeleitet."
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "lean-software-development": {
+      "titel": "Lean Software Development",
+      "aliase": [
+        "Lean"
+      ],
+      "inhalt": [
+        "Agile Variante mit Ursprung im Toyota-Produktionssystem (und Knoeppel, 1915). Leitidee: Verschwendung eliminieren – jede Aktivität weglassen, die das Ergebnis nicht verändert.",
+        "Prinzipien u.a.:",
+        "- nur wertvolle Features; inkrementell entwickeln (probieren statt dokumentieren)",
+        "- Entscheidungen spät treffen; möglichst schnell liefern (schnelles Feedback)",
+        "- Verantwortung ans Team; Qualität einbauen (CI, TDD); Wissen schaffen; das große Ganze sehen",
+        {
+          "merke": "Wichtige Visualisierungen: Value-Stream Maps und Kanban."
+        },
+        {
+          "hinweis": "Quelle: Softwareentwicklungsprozesse (Kapitel 12)"
+        }
+      ]
+    },
+    "projekt": {
+      "titel": "Projekt",
+      "aliase": [],
+      "inhalt": [
+        "Software entsteht meist in Projekten. Kernmerkmale eines Projekts: zeitlich abgeschlossen, definiertes Ziel, einmaliges Unterfangen, Ressourcenbeschränkung. Zentrale Herausforderung ist die rechtzeitige Auslieferung im festgelegten Budget.",
+        "Projektarten:",
+        "- Entwicklungsprojekt: Produkt für die eigene Organisation (Nutzende außerhalb)",
+        "- Auftragsprojekt: Auftragnehmerin und Auftraggeberin strikt getrennt",
+        "- EDV-Projekt: Nutzende, Auftraggeberin, Auftragnehmerin in einer Organisation",
+        "- System-Projekt: gemischt, Team nur teilweise Teil der Organisation",
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "managementfunktionen": {
+      "titel": "Managementfunktionen",
+      "aliase": [],
+      "inhalt": [
+        "Projektmanagement = 'Plan the work and work the plan'. Die klassischen Managementfunktionen:",
+        {
+          "schritte": [
+            "Planung: Abschätzung und zeitliche Einteilung von Ressourcen",
+            "Organisation: Wer macht was?",
+            "Mitarbeiter: motivierte Personen rekrutieren",
+            "Dirigieren: sicherstellen, dass das Team zusammenarbeitet",
+            "Monitoring/Controlling: Abweichungen erkennen und Aktionen korrigieren"
+          ]
+        },
+        {
+          "merke": "Weitere Aufgaben: Projektantrag, Zeit-/Kostenplanung, Risikomanagement, Projektüberwachung, Personalbeurteilung, Berichte."
+        },
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "lastenheft-vs-pflichtenheft": {
+      "titel": "Lastenheft vs. Pflichtenheft",
+      "aliase": [
+        "Lastenheft",
+        "Pflichtenheft"
+      ],
+      "inhalt": [
+        "Zwei zentrale Anforderungsdokumente, die sich in Autor und Detailgrad unterscheiden:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "Lastenheft",
+              "Pflichtenheft"
+            ],
+            [
+              "erstellt von",
+              "Kundin/Auftraggeberin",
+              "Auftragnehmerin"
+            ],
+            [
+              "Sicht",
+              "Was und Wofür (IST, Ziele, Anforderungen)",
+              "Wie (Realisierung der Anforderungen)"
+            ],
+            [
+              "Detailgrad",
+              "allgemein, wenig beschränkend",
+              "konkret und vollständig"
+            ],
+            [
+              "Rolle",
+              "oft in Ausschreibungen",
+              "Grundlage des Vertrags"
+            ]
+          ]
+        },
+        {
+          "merke": "Das Pflichtenheft präzisiert das Lastenheft: Es beschreibt, wie die Anforderungen des Lastenhefts umgesetzt werden."
+        },
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "meilenstein-lieferschritt": {
+      "titel": "Meilenstein / Lieferschritt",
+      "aliase": [
+        "Meilenstein",
+        "Lieferschritt"
+      ],
+      "inhalt": [
+        "Zwei Fortschrittspunkte in der Projektplanung:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "Meilenstein",
+              "Lieferschritt"
+            ],
+            [
+              "für",
+              "Projektmanagerin (intern)",
+              "Kundin (extern)"
+            ],
+            [
+              "Inhalt",
+              "Berichte, Prototypen, fertige Teilsysteme",
+              "Projektresultat für die Kundin"
+            ],
+            [
+              "Takt",
+              "etwa alle 2-3 Wochen",
+              "etwa alle 2-3 Wochen"
+            ]
+          ]
+        },
+        {
+          "merke": "Meilensteine müssen überprüfbar sein: 'Implementierung zu 80% fertig' ist schlecht, 'Anforderung X erfüllt' ist gut."
+        },
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "netzplan-kritischer-pfad": {
+      "titel": "Netzplan / kritischer Pfad",
+      "aliase": [
+        "Netzplan",
+        "kritischer Pfad"
+      ],
+      "inhalt": [
+        "Techniken der Zeitplanung: Das Projekt wird in Arbeitspakete (1-10 Wochen) mit Abhängigkeiten zerlegt; ein Netzplan stellt diese Abhängigkeiten dar.",
+        "Kritischer Pfad:",
+        "- der längste Pfad durch den Netzplan – bestimmt die minimale Projektdauer",
+        "- eine Verzögerung auf dem kritischen Pfad verzögert das Gesamtprojekt (dort besonders genau/pessimistisch planen)",
+        "- Pakete außerhalb haben einen Puffer (Slack)",
+        {
+          "merke": "Alternative Darstellung: Gantt-Diagramm (auch für Ressourcen). Tools: MS Project, GanttProject."
+        },
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "brooks-gesetz": {
+      "titel": "Brooks' Gesetz",
+      "aliase": [
+        "Brooks' Law",
+        "Brooksches Gesetz"
+      ],
+      "inhalt": [
+        "'Adding manpower to a late software project makes it later.' (Fred Brooks). Mehr Leute in einer späten Projektphase verlangsamen das Projekt, statt es zu beschleunigen.",
+        "Gründe:",
+        "- Produktivität ist nicht proportional zur Personenzahl",
+        "- zusätzlicher Kommunikations- und Einarbeitungs-Overhead",
+        {
+          "merke": "Mythos: 'Wenn wir in Verzug sind, holen wir mit mehr Programmierern auf.' Realität: Es wird meist langsamer."
+        },
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "fast-schon-fertig-syndrom": {
+      "titel": "Fast-schon-fertig-Syndrom",
+      "aliase": [
+        "90-90-Regel"
+      ],
+      "inhalt": [
+        "Beobachtung, dass die letzten 10 % der Arbeit rund 40 % der Zeit beanspruchen. Schätzungen wie 'zu 90% fertig' sind daher trügerisch.",
+        {
+          "merke": "Gegenmittel: Fortschritt objektiv messbar machen (überprüfbare Meilensteine) und sich nicht allein auf die Selbsteinschätzung der Entwickler verlassen."
+        },
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "risikomanagement": {
+      "titel": "Risikomanagement",
+      "aliase": [],
+      "inhalt": [
+        "'If you don't actively attack risks, they will actively attack you.' Systematischer Umgang mit Projektrisiken (Zeit, Budget, Personal), Produktrisiken (Technologie, Wartung) und Businessrisiken (Markt, Management).",
+        {
+          "schritte": [
+            "Risikoerkennung: Checklisten, Teamarbeit",
+            "Risikoanalyse: Wahrscheinlichkeit und Auswirkung grob schätzen (Fokus auf Top-10)",
+            "Risikoplanung: Vermeidungs-/Minimierungsstrategien, Notfallpläne",
+            "Überwachung: Risiken laufend beobachten"
+          ]
+        },
+        {
+          "merke": "Typische Strategien: früh Prototypen entwickeln, inkrementell entwickeln, gutes Personal, Komponenten einkaufen/wiederverwenden."
+        },
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "chief-programming-team": {
+      "titel": "Chief Programming Team",
+      "aliase": [
+        "Chefprogrammierer-Team"
+      ],
+      "inhalt": [
+        "Teamorganisation rund um eine herausragende Chefprogrammiererin, die volle Verantwortung für Design, Programmierung, Test und Installation trägt und von Spezialisten unterstützt wird.",
+        "Rollen u.a.:",
+        "- Chefprogrammiererin (zentrale Verantwortung)",
+        "- Backup-Programmiererin (kennt den Stand, entwickelt Testfälle)",
+        "- Bibliothekarin (verwaltet alle Informationen); dazu Admin, Tool-Dev, Doku, Tester",
+        {
+          "achtung": "Probleme: schwer, eine talentierte Chefprogrammiererin zu finden; kann Organisationsstrukturen stören und für die übrigen demotivierend wirken."
+        },
+        {
+          "hinweis": "Quelle: Projektmanagement (Kapitel 13)"
+        }
+      ]
+    },
+    "anforderung-requirement": {
+      "titel": "Anforderung (Requirement)",
+      "aliase": [
+        "Requirement",
+        "Anforderung"
+      ],
+      "inhalt": [
+        "Eine Bedingung oder Eigenschaft, die ein System benötigt, um ein Problem zu lösen, ein Ziel zu erreichen oder einem Vertrag/Standard zu genügen (nach Pohl). Anforderungen werden von Stakeholdern bestimmt und spezifizieren Eigenschaften, Funktionalität, Einsatzszenario und Qualität.",
+        {
+          "merke": "Gute Anforderungen sind objektiv verifizierbar formuliert – 'einfach zu benutzen' ist sinnlos, eine messbare Metrik (z.B. max. 2 Fehler/Tag nach 2h Training) ist gut."
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "requirements-engineering": {
+      "titel": "Requirements Engineering",
+      "aliase": [
+        "RE"
+      ],
+      "inhalt": [
+        "Phase des Software-Lebenszyklus, in der systematisch ermittelt, analysiert, beschrieben und geprüft wird, was ein System leisten soll. Ziel ist, das richtige Produkt zu bauen – Anforderungsfehler sind umso teurer, je später sie gefunden werden.",
+        "Warum wichtig: Kunden wissen oft nicht genau, was sie wollen, und nutzen eigene Fachsprache; Stakeholder widersprechen sich; Anforderungen ändern sich ('requirements always evolve' → 'plan for change').",
+        {
+          "merke": "'Requirements sind für Kunden; Spezifikationen sind für Analysten und Entwickler.'"
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "re-prozess-4-aktivitäten": {
+      "titel": "RE-Prozess (4 Aktivitäten)",
+      "aliase": [
+        "RE-Prozess"
+      ],
+      "inhalt": [
+        "Der Requirements-Engineering-Prozess nach Sommerville mit vier Aktivitäten:",
+        {
+          "schritte": [
+            "Feasibility Study: Ist der Bedarf mit verfügbarer Technologie/Budget erfüllbar?",
+            "Elicitation & Analysis: herausfinden, was die Kunden brauchen",
+            "Specification: Anforderungen in verständlicher Form festhalten (Vertrag Kunde-Anbieter)",
+            "Validation: auf Realisierbarkeit, Konsistenz und Vollständigkeit prüfen"
+          ]
+        },
+        {
+          "merke": "Praktisch oft als 4 Schritte: Ermittlung, Analyse, Beschreibung, Revision."
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "funktional-vs-nicht-funktional": {
+      "titel": "Funktional vs. nicht-funktional",
+      "aliase": [
+        "funktionale Anforderung",
+        "nicht-funktionale Anforderung"
+      ],
+      "inhalt": [
+        "Zwei Arten von Anforderungen:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "funktional",
+              "nicht-funktional"
+            ],
+            [
+              "Frage",
+              "WAS soll das System leisten?",
+              "WIE gut soll es arbeiten?"
+            ],
+            [
+              "Inhalt",
+              "Dienste, Ein-/Ausgaben, Verhalten",
+              "Qualität: Performance, Zuverlässigkeit, Benutzbarkeit, Sicherheit"
+            ],
+            [
+              "Erhebung eher",
+              "szenario-basiert",
+              "stakeholder-basiert"
+            ]
+          ]
+        },
+        {
+          "beispiel": "funktional: 'Nichtbenutzer dürfen nicht eingeschränkt werden.' nicht-funktional: '80% der Anfragen unter 0,1 s; Verfügbarkeit 99,99%.'"
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "stakeholder--vs-szenario-basiert": {
+      "titel": "Stakeholder- vs. szenario-basiert",
+      "aliase": [
+        "stakeholder-basiert",
+        "szenario-basiert"
+      ],
+      "inhalt": [
+        "Zwei Ansätze der Anforderungsermittlung:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "stakeholder-basiert",
+              "szenario-basiert"
+            ],
+            [
+              "Vorgehen",
+              "Stakeholder identifizieren und befragen",
+              "relevante (Arbeits-)Abläufe durchspielen"
+            ],
+            [
+              "Vorteil",
+              "Anforderungen nach Personen gebündelt",
+              "orientiert sich an normalen Systemabläufen"
+            ],
+            [
+              "Nachteil",
+              "Sinn/Ziel des Systems tritt zurück",
+              "seltene Abläufe/indirekt Betroffene leicht vergessen"
+            ]
+          ]
+        },
+        {
+          "merke": "Faustregel: funktionale Anforderungen eher szenario-basiert, nicht-funktionale eher stakeholder-basiert erheben."
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "use-case-vs-szenario": {
+      "titel": "Use Case vs. Szenario",
+      "aliase": [
+        "Use Case",
+        "Szenario"
+      ],
+      "inhalt": [
+        "Zwei verwandte Begriffe der Anforderungsbeschreibung:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "Use Case",
+              "Szenario"
+            ],
+            [
+              "Definition",
+              "Spezifikation einer Sequenz von Aktionen inkl. Varianten, die ein System mit Aktoren ausführen kann",
+              "ein konkreter Pfad auftretender Aktionen ab einem initialen Zustand"
+            ],
+            [
+              "Umfang",
+              "allgemein (alle Varianten)",
+              "ein konkreter Ablauf"
+            ]
+          ]
+        },
+        {
+          "beispiel": "Use Case: 'eine DVD im Internet kaufen.' Szenario: 'Verbinde zu myDVD.com → Suchseite → Suchbegriff eingeben → ...'."
+        },
+        {
+          "merke": "Use Cases werden u.a. in UML-Use-Case-Diagrammen dargestellt, konkrete Szenarien z.B. in Sequenzdiagrammen."
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "überprüfbarkeit": {
+      "titel": "Überprüfbarkeit",
+      "aliase": [
+        "Verifizierbarkeit",
+        "Testbarkeit von Anforderungen"
+      ],
+      "inhalt": [
+        "Eigenschaft guter Anforderungen: Sie müssen so formuliert sein, dass ihre Erfüllung objektiv geprüft (verifiziert/gemessen) werden kann.",
+        {
+          "tabelle": [
+            [
+              "schlecht (unpräzise)",
+              "gut (verifizierbar)"
+            ],
+            [
+              "'soll einfach zu benutzen sein'",
+              "'erfahrene Nutzer können nach 2h Training alle Funktionen nutzen; max. 2 Fehler/Tag'"
+            ]
+          ]
+        },
+        {
+          "merke": "Hilfsmittel: präzise Metriken (Antwortzeit, Transaktionen/Sekunde, Verfügbarkeit, mittlere Zeit bis Ausfall) und ein 'Fit Criterion' je Anforderung. Wichtig auch bei der Abnahme (Vertragsgrundlage)."
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "ieee-std-830-kriterien": {
+      "titel": "IEEE-Std-830-Kriterien",
+      "aliase": [
+        "IEEE 830",
+        "IEEE Std 830"
+      ],
+      "inhalt": [
+        "Kriterien für gute Anforderungen nach IEEE Std 830-1998. Eine gute Anforderungsspezifikation ist:",
+        "- korrekt, eindeutig, vollständig, konsistent",
+        "- gewichtet nach Wichtigkeit und Stabilität",
+        "- überprüfbar, modifizierbar, nachvollziehbar",
+        {
+          "merke": "Typische Praxisprobleme dagegen: Lack of clarity, Requirements confusion (funktional/nicht-funktional vermischt), Requirements amalgamation (mehrere Anforderungen in einer)."
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "volere-template": {
+      "titel": "Volere-Template",
+      "aliase": [
+        "Volere",
+        "Snow Card"
+      ],
+      "inhalt": [
+        "Schema zur einheitlichen, überprüfbaren Beschreibung von Anforderungen – jede Anforderung auf einer 'Snow Card'.",
+        "Fünf Hauptkategorien: Project Drivers, Project Constraints, Functional Requirements, Non-Functional Requirements, Project Issues.",
+        "Felder einer Snow Card u.a.: Req-ID, Req-Type, Description, Rationale, Originator, Fit Criterion (messbar!), Priority, Conflicts, History.",
+        {
+          "merke": "Das 'Fit Criterion' macht die Anforderung testbar. Verwandte Schemata: IEEE Std 830-1998, FURPS/FURPS+."
+        },
+        {
+          "hinweis": "Quelle: Requirements Engineering (Kapitel 14)"
+        }
+      ]
+    },
+    "responsibility-driven-design-rdd": {
+      "titel": "Responsibility-Driven Design (RDD)",
+      "aliase": [
+        "RDD",
+        "Responsibility-Driven Design"
+      ],
+      "inhalt": [
+        "Analyse- und Design-Technik (Wirfs-Brock), die von den Anforderungen zu einem objektorientierten Entwurf führt, indem Klassen und ihre Verantwortlichkeiten in den Mittelpunkt gestellt werden. Der Prozess ist iterativ, nicht algorithmisch – eine Methode gibt Richtlinien, keine festen Regeln.",
+        "Ablauf:",
+        {
+          "schritte": [
+            "Klassenkandidaten finden",
+            "Verantwortlichkeiten identifizieren und zuweisen",
+            "Kollaborationen zwischen Objekten bestimmen",
+            "gemeinsame Verantwortlichkeiten zu Klassenhierarchien bündeln",
+            "Kollaborationen konkretisieren",
+            "Verantwortlichkeiten in Signaturen/Protokolle umsetzen"
+          ]
+        },
+        {
+          "merke": "Spezifiziert, WAS ein Objekt tut, nicht WIE – kombinierbar mit verschiedenen Methoden/Notationen (z.B. UML)."
+        },
+        {
+          "hinweis": "Quelle: Responsibility-Driven Design (Kapitel 15)"
+        }
+      ]
+    },
+    "verantwortlichkeit-responsibility": {
+      "titel": "Verantwortlichkeit (Responsibility)",
+      "aliase": [
+        "Responsibility",
+        "Verantwortlichkeit"
+      ],
+      "inhalt": [
+        "Eine Verantwortlichkeit ist das Wissen, das ein Objekt verwaltet/anbietet, und die Aktionen, die es ausführen kann. Sie beschreibt die öffentlichen Leistungen eines Objekts für seine Klienten – WAS es tut, nicht WIE.",
+        "Identifizieren:",
+        "- Verben in der Spezifikation hervorheben; System-Walkthrough über viele Szenarien",
+        "- aus Klassennamen → Rollen → Verantwortlichkeiten ableiten",
+        {
+          "merke": "System-Intelligenz gleichmäßig verteilen; Verhalten bei der zugehörigen Information halten (Kapselung); Verantwortlichkeiten so generell wie möglich ('draw yourself' statt 'draw a line')."
+        },
+        {
+          "hinweis": "Quelle: Responsibility-Driven Design (Kapitel 15)"
+        }
+      ]
+    },
+    "klassenfindung": {
+      "titel": "Klassenfindung",
+      "aliase": [
+        "Klassen finden"
+      ],
+      "inhalt": [
+        "Erster RDD-Schritt: aus der Requirements-Spezifikation Klassenkandidaten ableiten. Heuristik: nach Nomen/Nominalphrasen suchen und in offensichtliche Klassen, Kandidaten und Nicht-Klassen trennen.",
+        "Auswahlprinzipien:",
+        "- physikalische Objekte und konzeptuelle Entitäten modellieren",
+        "- ein Wort je Konzept wählen; bei Adjektiven/zusammengesetzten Nomen vorsichtig sein",
+        "- Kategorien von Klassen und Schnittstellen zum System modellieren",
+        "- Attributwerte statt Attribute modellieren (z.B. Punkt statt 'center')",
+        {
+          "merke": "Die Kandidatenliste entwickelt sich im Designverlauf weiter."
+        },
+        {
+          "hinweis": "Quelle: Responsibility-Driven Design (Kapitel 15)"
+        }
+      ]
+    },
+    "zuweisungsprinzipien-pelrines-laws": {
+      "titel": "Zuweisungsprinzipien (Pelrine's Laws)",
+      "aliase": [
+        "Pelrine's Laws",
+        "Pelrines Laws"
+      ],
+      "inhalt": [
+        "Faustregeln zur Zuweisung von Verantwortlichkeiten an Klassen:",
+        {
+          "schritte": [
+            "'Don't do anything you can push off to someone else.' – schiebe Arbeit an das zuständige Objekt ab",
+            "'Don't let anyone else play with you.' – nur das Objekt selbst bestimmt die erlaubten Aktionen auf seinen Daten"
+          ]
+        },
+        {
+          "beispiel": "Klassen Buch und Bibliothek: Die Bibliothek sucht nicht selbst im Text eines Buches (Law 1); der Text gehört zum Buch, also bestimmt nur die Klasse Buch die Aktionen darauf (Law 2)."
+        },
+        {
+          "merke": "Ziel: Information an einem Ort halten, Verantwortlichkeiten nah am Objekt (nicht beim Nutzer) – fördert Kapselung und lose Kopplung."
+        },
+        {
+          "hinweis": "Quelle: Responsibility-Driven Design (Kapitel 15)"
+        }
+      ]
+    },
+    "kollaboration": {
+      "titel": "Kollaboration",
+      "aliase": [
+        "Kollaborationen",
+        "Collaboration"
+      ],
+      "inhalt": [
+        "Eine Kollaboration ist eine Anfrage eines Objekts (Client Request) an den Dienst eines anderen, die nötig ist, um eine Verantwortlichkeit zu erfüllen. Kollaborationen enthüllen Kontroll-/Informationsflüsse und letztlich Subsysteme.",
+        "Finden – für jede Verantwortlichkeit fragen:",
+        "- Kann die Klasse die Verantwortlichkeit allein erfüllen? Falls nein: was braucht sie, von welcher Klasse?",
+        "- für jede Klasse: Was weiß sie? Wer braucht ihre Informationen/Ergebnisse?",
+        {
+          "merke": "Klassen, die mit niemandem interagieren, sind verdächtig und ggf. zu streichen; ungewöhnliche Kommunikationsmuster deuten auf falsch zugewiesene Verantwortlichkeiten hin."
+        },
+        {
+          "hinweis": "Quelle: Responsibility-Driven Design (Kapitel 15)"
+        }
+      ]
+    },
+    "crc-karten": {
+      "titel": "CRC-Karten",
+      "aliase": [
+        "CRC-Card",
+        "CRC"
+      ],
+      "inhalt": [
+        "Class-Responsibility-Collaboration-Karten: ein einfaches Werkzeug des Responsibility-Driven Design. Je Klasse eine Karteikarte mit drei Feldern: Klassenname, Verantwortlichkeiten und Kollaborateure (Klassen, mit denen sie zusammenarbeitet).",
+        {
+          "tabelle": [
+            [
+              "Klassenname",
+              ""
+            ],
+            [
+              "Verantwortlichkeiten",
+              "Kollaborationen"
+            ],
+            [
+              "was die Klasse weiß/tut",
+              "welche Klassen sie dafür braucht"
+            ]
+          ]
+        },
+        {
+          "merke": "Die Karten sind bewusst klein, um Verantwortlichkeiten knapp zu halten; im Team werden damit Szenarien durchgespielt ('Walkthrough'), um Verantwortlichkeiten und Kollaborationen zu verteilen."
+        },
+        {
+          "hinweis": "Quelle: Responsibility-Driven Design (Kapitel 15)"
+        }
+      ]
+    },
+    "abstrakte-klasse": {
+      "titel": "Abstrakte Klasse",
+      "aliase": [],
+      "bedeutungen": [
+        {
+          "fach": null,
+          "inhalt": [
+            "Eine abstrakte Klasse bündelt gemeinsame Verantwortlichkeiten mehrerer Klassen; von ihr kann man nur erben, sie aber nicht instanziieren (im Gegensatz zur konkreten Klasse). 'Kategorien' sind gute Kandidaten für abstrakte Oberklassen.",
+            "Gute Hierarchien (kind-of):",
+            "- Unterklassen unterstützen alle geerbten Verantwortlichkeiten und ergänzen eher mehr",
+            "- gemeinsame Verantwortlichkeiten so weit oben wie möglich; fehlende Oberklassen einführen",
+            "- abstrakte Klassen erben nicht von konkreten; Klassen ohne neue Funktionalität eliminieren",
+            {
+              "hinweis": "Quelle: Responsibility-Driven Design (Kapitel 15)"
+            }
+          ]
+        },
+        {
+          "fach": "Java",
+          "inhalt": [
+            "In Java eine mit **abstract** deklarierte Klasse. Sie lässt sich nicht instanziieren, wohl aber beerben.",
+            {
+              "code": "public abstract class GraphicObject {\n    int x, y;\n    void moveTo(int nx, int ny) { … }   // mit Rumpf\n    abstract void draw();                // ohne Rumpf, Semikolon\n}",
+              "lang": "java"
+            },
+            "- Eine **abstrakte Methode** wird ohne Implementierung deklariert: keine geschweiften Klammern, stattdessen ein Semikolon.",
+            "- Enthält eine Klasse eine abstrakte Methode, muss sie selbst abstrakt sein.",
+            "- Umgekehrt gilt das nicht: Eine abstrakte Klasse darf ganz ohne abstrakte Methoden auskommen.",
+            {
+              "tabelle": [
+                [
+                  "",
+                  "abstrakte Klasse",
+                  "Interface"
+                ],
+                [
+                  "Felder",
+                  "auch nicht-statisch, nicht-final",
+                  "immer public static final"
+                ],
+                [
+                  "Sichtbarkeiten",
+                  "public, protected, private",
+                  "im Wesentlichen public"
+                ],
+                [
+                  "wie viele erbbar",
+                  "genau eine",
+                  "beliebig viele"
+                ]
+              ]
+            },
+            {
+              "merke": "Die Frage abstrakte Klasse **oder** Interface ist oft die falsche. Das Interface legt fest, was der Typ kann; die abstrakte Klasse ist ein Angebot, sich beim Umsetzen Arbeit zu sparen – HashMap benutzt beides zugleich."
+            }
+          ],
+          "kapitel": [
+            166
+          ]
+        }
+      ]
+    },
+    "protokoll": {
+      "titel": "Protokoll",
+      "aliase": [
+        "Protocol"
+      ],
+      "inhalt": [
+        "Ein Protokoll ist die Menge der Signaturen (das Interface), die zu einer Klasse gehören. Es wird gegen Ende des RDD aus den Verantwortlichkeiten abgeleitet.",
+        "- für öffentliche Verantwortlichkeiten spezifizieren",
+        "- für private nur, wenn sie in Subklassen genutzt/implementiert werden (protected)",
+        {
+          "merke": "Vorgehen: je Klasse ein Protokoll entwerfen, dann Design-Spezifikationen für Klassen, Subsysteme und Kontrakte schreiben. Erst hier wird das WIE/Interface konkret."
+        },
+        {
+          "hinweis": "Quelle: Responsibility-Driven Design (Kapitel 15)"
+        }
+      ]
+    },
+    "softwarearchitektur": {
+      "titel": "Softwarearchitektur",
+      "aliase": [
+        "Software-Architektur"
+      ],
+      "inhalt": [
+        "Die Architektur eines Systems umfasst die Struktur(en) seiner Teile, deren extern sichtbare Eigenschaften (Module mit Interfaces, Komponenten) und die Beziehungen/Bedingungen zwischen ihnen. Kurz: eine Menge von Design-Entscheidungen über ein (Sub)System.",
+        {
+          "merke": "Abgrenzung: Design beschreibt den feinen Aufbau (Klassen in einem Modul, siehe RDD); Architektur den groben Aufbau (welche Komponenten/Subsysteme und wie sie interagieren)."
+        },
+        "Eine schlechte Architektur lässt sich nicht durch gute Implementierung retten; ein hübsches Boxen-Diagramm ist noch keine Architektur.",
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "subsystem-modul-komponente": {
+      "titel": "Subsystem / Modul / Komponente",
+      "aliase": [
+        "Subsystem"
+      ],
+      "inhalt": [
+        "Drei Bausteinbegriffe der Architektur:",
+        {
+          "tabelle": [
+            [
+              "Begriff",
+              "Bedeutung"
+            ],
+            [
+              "Subsystem",
+              "selbst ein System; arbeitet unabhängig von anderen Subsystemen"
+            ],
+            [
+              "Modul",
+              "Systemkomponente, die Dienste für andere anbietet, aber kein eigenständiges System ist"
+            ],
+            [
+              "Komponente",
+              "unabhängig auslieferbare Einheit mit verborgenem Design/Implementierung und definiertem Interface"
+            ]
+          ]
+        },
+        {
+          "merke": "Komponenten kapseln ihre Implementierung (Information Hiding) und lassen sich über ihre Schnittstelle zu größeren Systemen zusammensetzen."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "architektur-stil": {
+      "titel": "Architektur-Stil",
+      "aliase": [
+        "Architectural Style",
+        "Architekturstil"
+      ],
+      "inhalt": [
+        "Ein Architektur-Stil definiert eine Familie von Systemen über ein Muster der strukturellen Organisation: ein Vokabular von Komponenten- und Konnektor-Typen sowie Regeln, wie sie kombiniert werden dürfen (Shaw & Garlan).",
+        {
+          "merke": "Beispiele für Stile/Muster: Schichtenarchitektur, Client-Server, MVC, Pipes-and-Filters, Microservices, Peer-to-Peer."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "schichtenarchitektur": {
+      "titel": "Schichtenarchitektur",
+      "aliase": [
+        "Layered Architecture",
+        "Schichtenmodell"
+      ],
+      "inhalt": [
+        "Architekturmuster, das ein System in Schichten organisiert; jede Schicht bietet der Schicht darüber Dienste an. Elemente sehen nur die eigene Schicht oder die darunter; mit höheren Schichten wird per Callback kommuniziert.",
+        "Vorteile:",
+        "- inkrementelle Entwicklung der Schichten",
+        "- ändert sich das Interface einer Schicht, sind nur benachbarte Schichten betroffen",
+        "- Modularität, hohe Kohäsion",
+        {
+          "beispiel": "Klassische 3-Schichten: Präsentation → Logik → Daten (z.B. JavaScript / Tomcat / JDBC+Oracle); auch das OSI-Referenzmodell."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "client-server": {
+      "titel": "Client-Server",
+      "aliase": [
+        "Client-Server-Architektur"
+      ],
+      "inhalt": [
+        "Architektur, die Applikationslogik auf Klienten und Server-Subsysteme verteilt, die (potenziell auf verschiedenen Maschinen) über ein Netzwerk kommunizieren.",
+        {
+          "tabelle": [
+            [
+              "Vorteile",
+              "Nachteile"
+            ],
+            [
+              "einfache Datenverteilung",
+              "kein geteiltes Datenmodell"
+            ],
+            [
+              "effektive Hardwareauslastung",
+              "redundante Verwaltung"
+            ],
+            [
+              "einfaches Hinzufügen neuer Server",
+              "evtl. zentrale Registrierung nötig"
+            ]
+          ]
+        },
+        {
+          "merke": "Abgrenzung Monolith: eine einzelne logische Anwendung (z.B. WAR/EAR-Datei). Client-Server skaliert besser, aber alle traditionellen Muster sind schwer skalierbar."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "model-view-controller-mvc": {
+      "titel": "Model-View-Controller (MVC)",
+      "aliase": [
+        "MVC",
+        "Model-View-Controller"
+      ],
+      "inhalt": [
+        "Architekturmuster, das Präsentation und Interaktion von den Daten trennt – nützlich, wenn auf dieselben Daten auf mehrere Arten zugegriffen oder sie unterschiedlich dargestellt werden.",
+        {
+          "tabelle": [
+            [
+              "Komponente",
+              "Aufgabe"
+            ],
+            [
+              "Model",
+              "verwaltet Daten und Operationen; meldet der View Zustandsänderungen"
+            ],
+            [
+              "View",
+              "stellt die Daten dar; sendet Nutzerereignisse an den Controller"
+            ],
+            [
+              "Controller",
+              "verarbeitet Nutzerinteraktion; aktualisiert Model und wählt/aktualisiert die View"
+            ]
+          ]
+        },
+        {
+          "merke": "Erlaubt mehrere Views derselben Daten und das Ändern der Daten unabhängig von ihrer Repräsentation. Typisch in Web-Frameworks (HTTP-Request → Controller → Model/DB → View)."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "microservices": {
+      "titel": "Microservices",
+      "aliase": [
+        "MicroServices",
+        "Microservice"
+      ],
+      "inhalt": [
+        "Architektur, die ein System nach fachlichen Funktionen in autonome, unabhängige Services zerlegt. Jeder Service bringt seine Daten, Business-Logik und Sichten selbst mit, läuft in eigenen Prozessen und ist unabhängig entwickel-, test- und auslieferbar.",
+        "- leichtgewichtige Kommunikation (meist REST-API über HTTP/JSON), maximale Unabhängigkeit",
+        "- Skalierung nur der tatsächlich überlasteten Funktionen; einzelne Services austauschbar",
+        "- Teamzuschnitt je Service (Conway's Law: die Systemstruktur spiegelt die Kommunikationsstruktur der Organisation)",
+        {
+          "achtung": "Nachteile: verteiltes System mit allen Folgen; hoher Kommunikationsaufwand; erfordert klare Service-Schnitte (z.B. via Domain-Driven Design) und eine CI/CD-Pipeline."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "pipes-and-filters": {
+      "titel": "Pipes-and-Filters",
+      "aliase": [
+        "Pipes and Filters"
+      ],
+      "inhalt": [
+        "Spezialarchitektur: Daten durchlaufen eine Kette von Filtern, die jeweils Daten transformieren, verbunden durch Pipes (Verbindungsglieder, die Daten weiterleiten).",
+        "- Filter/Transformationen leicht hinzufügbar/entfernbar; parallelisierbar (Lastbalancierung)",
+        "- robust, performant, skalierbar, gut wartbar",
+        {
+          "achtung": "Nachteile: steigende Komplexität, möglicher Buffer-Overflow."
+        },
+        {
+          "beispiel": "Unix-Pipeline: tar cf - . | gzip -9 | ...; oder CGI: HTML-Form → CGI-Skript → generierte HTML-Seite."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "kopplung--kohäsion": {
+      "titel": "Kopplung & Kohäsion",
+      "aliase": [],
+      "inhalt": [
+        "Zwei zentrale Qualitätsmaße für den Aufbau von Modulen/Komponenten – auch auf Architekturebene:",
+        {
+          "tabelle": [
+            [
+              "Maß",
+              "Kopplung (Coupling)",
+              "Kohäsion (Cohesion)"
+            ],
+            [
+              "misst",
+              "Abhängigkeit zwischen Modulen",
+              "Zusammengehörigkeit innerhalb eines Moduls"
+            ],
+            [
+              "Ziel",
+              "niedrig (lose Kopplung)",
+              "hoch"
+            ]
+          ]
+        },
+        {
+          "merke": "Lose Kopplung + hohe Kohäsion erleichtern Austausch, Skalierung, paralleles Entwickeln und Testen von Subsystemen – ein Hauptziel guter Architektur (z.B. bei Microservices)."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "c4-modell": {
+      "titel": "C4-Modell",
+      "aliase": [
+        "C4"
+      ],
+      "inhalt": [
+        "Methode zur Modellierung von Softwarearchitektur in vier Abstraktions-/Zoomstufen (Simon Brown). Leitidee: Abstraktionen sind wichtiger als Notationen; ein Diagramm ist eine 'Landkarte' für unterschiedliche Adressaten.",
+        {
+          "tabelle": [
+            [
+              "Ebene",
+              "zeigt",
+              "Adressat"
+            ],
+            [
+              "C1 Context",
+              "System in seiner Umwelt (Nutzer, Fremdsysteme)",
+              "nicht-technische Personen"
+            ],
+            [
+              "C2 Container",
+              "grobe, technologie-fokussierte Bausteine (Apps, Datenspeicher)",
+              "Entwickler/Ops"
+            ],
+            [
+              "C3 Component",
+              "Komponenten eines Containers",
+              "Entwickler"
+            ],
+            [
+              "C4 Code",
+              "Implementierung (z.B. UML-Klassendiagramm)",
+              "optional, nur bei Bedarf"
+            ]
+          ]
+        },
+        {
+          "merke": "Kein Zwang zur Reihenfolge oder dazu, alle Ebenen zu modellieren. C4 = Context, Containers, Components, Code."
+        },
+        {
+          "hinweis": "Quelle: Softwarearchitektur (Kapitel 16)"
+        }
+      ]
+    },
+    "uml": {
+      "titel": "UML",
+      "aliase": [
+        "Unified Modeling Language"
+      ],
+      "inhalt": [
+        "Unified Modeling Language: grafische Standard-Notation zur Dokumentation objektorientierter Modelle, entstanden aus den Methoden von Booch, Rumbaugh (OMT) und Jacobson (Use Cases) – den 'three amigos'. UML ist eine Notation, keine Methode/kein Prozess; OMG-Standard seit 1997, UML 2.0 (2005, mit OCL).",
+        "Warum: Teams müssen kommunizieren ('ein Bild sagt mehr als tausend Worte'); UML dokumentiert Annahmen und bietet verschiedene Sichten auf dasselbe Artefakt.",
+        {
+          "tabelle": [
+            [
+              "Diagramm",
+              "zeigt"
+            ],
+            [
+              "Klassendiagramm",
+              "Struktur: Klassen, Objekte, Beziehungen"
+            ],
+            [
+              "Use-Case-Diagramm",
+              "externe Aktoren und ihre Use Cases"
+            ],
+            [
+              "Sequenzdiagramm",
+              "zeitliche Nachrichtenfolge eines Szenarios"
+            ],
+            [
+              "Zustandsdiagramm",
+              "Zustände eines Objekts und Übergänge"
+            ]
+          ]
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "klassendiagramm": {
+      "titel": "Klassendiagramm",
+      "aliase": [
+        "Class Diagram"
+      ],
+      "inhalt": [
+        "UML-Strukturdiagramm: zeigt generische Beschreibungen möglicher Systeme über Klassen und ihre Beziehungen (Objektdiagramme zeigen dagegen konkrete Instanzen). Attribute und Operationen heißen zusammen Features.",
+        "Notation:",
+        "- Attribut: name: type = initialValue { property }",
+        "- Operation: name(param: type = default, ...): resultType",
+        "- Beziehungen: Assoziation, Aggregation/Komposition, Generalisierung",
+        {
+          "achtung": "Klassendiagramme können in Datenmodelle abgleiten – den Fokus auf das Verhalten halten, nicht nur auf Daten."
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "assoziation": {
+      "titel": "Assoziation",
+      "aliase": [
+        "Association"
+      ],
+      "inhalt": [
+        "Strukturelle Beziehung zwischen Objekten (meist binär, möglich auch n-är). Optional mit Name und Leserichtung; an den Endpunkten stehen Rollennamen und Multiplizitäten.",
+        "- Assoziationen können auch als Attribute dargestellt werden (je nach Übersichtlichkeit)",
+        "- eine Assoziation kann selbst Attribute tragen → Assoziationsklasse",
+        {
+          "merke": "Aggregation und Komposition sind Sonderformen der Assoziation mit 'part-whole'-Bedeutung."
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "aggregation-vs-komposition": {
+      "titel": "Aggregation vs. Komposition",
+      "aliase": [
+        "Aggregation",
+        "Komposition"
+      ],
+      "inhalt": [
+        "Zwei Sonderformen der Assoziation mit 'part-whole'-Bedeutung, in UML durch einen Diamanten am Ganzen markiert:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "Aggregation",
+              "Komposition"
+            ],
+            [
+              "Diamant",
+              "leer (durchsichtig)",
+              "gefüllt"
+            ],
+            [
+              "Bedeutung",
+              "'benutzt' – Teile geteilt/unabhängig",
+              "'besitzt' – Teile gehören zum Ganzen"
+            ],
+            [
+              "Lebensdauer",
+              "Teil existiert ohne Ganzes weiter",
+              "Teil verliert ohne Ganzes seine Bedeutung"
+            ]
+          ]
+        },
+        {
+          "beispiel": "Firma–Mitarbeiter = Aggregation (Personen existieren weiter); Firma–Kundenkonten = Komposition (ohne Firma bedeutungslos)."
+        },
+        {
+          "merke": "Im Code: Aggregation hält eine übergebene Referenz (Konstruktor-Parameter), Komposition erzeugt das Teil selbst (new im Konstruktor)."
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "multiplizität": {
+      "titel": "Multiplizität",
+      "aliase": [
+        "Multiplikator"
+      ],
+      "inhalt": [
+        "Angabe an einem Assoziationsende, mit wie vielen Objekten der Gegenseite ein Objekt verbunden ist.",
+        {
+          "tabelle": [
+            [
+              "Notation",
+              "Bedeutung"
+            ],
+            [
+              "0..1",
+              "null oder eins"
+            ],
+            [
+              "1",
+              "genau eins"
+            ],
+            [
+              "*",
+              "beliebig viele"
+            ],
+            [
+              "1..*",
+              "eins oder mehr"
+            ],
+            [
+              "1..n",
+              "eins bis n"
+            ]
+          ]
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "generalisierung-vererbung": {
+      "titel": "Generalisierung (Vererbung)",
+      "aliase": [
+        "Vererbung",
+        "Inheritance"
+      ],
+      "bedeutungen": [
+        {
+          "fach": null,
+          "inhalt": [
+            "UML-Beziehung, bei der eine Unterklasse ihre Oberklasse spezialisiert (Pfeil mit leerer Dreiecksspitze zur Oberklasse). Drückt eine 'is-a'-Beziehung aus.",
+            "Nutzen:",
+            "- konzeptuelle Hierarchie (z.B. Person → Angestellter → Manager)",
+            "- Polymorphie: verwandte Klassen einheitlich nutzbar",
+            "- Wiederverwendung: gemeinsame Interfaces, Datenstrukturen und Verhalten teilen",
+            {
+              "hinweis": "Quelle: UML (Kapitel 17)"
+            }
+          ]
+        },
+        {
+          "fach": "Java",
+          "inhalt": [
+            "In Java hat jede Klasse **genau eine** direkte Oberklasse (Einfachvererbung); ohne extends-Angabe ist es java.lang.Object. Jede Klasse steht damit in einer Kette, die bis Object hinaufreicht.",
+            "- Vererbt werden **alle Mitglieder**: Felder, Methoden und geschachtelte Klassen.",
+            "- **Konstruktoren sind keine Mitglieder** und werden nicht vererbt – aufrufen lässt sich der Konstruktor der Oberklasse aber mit super(…).",
+            "- Von Interfaces lassen sich beliebig viele umsetzen; die Beschränkung auf eines gilt nur für Klassen.",
+            {
+              "merke": "Die Beschränkung auf eine Oberklasse ist der Grund, warum Records von keiner Klasse erben können: Sie erben bereits von java.lang.Record. Für sie bleibt nur der Weg über Interfaces."
+            }
+          ],
+          "kapitel": [
+            166
+          ]
+        }
+      ]
+    },
+    "use-case-diagramm": {
+      "titel": "Use-Case-Diagramm",
+      "aliase": [
+        "Use Case Diagramm"
+      ],
+      "inhalt": [
+        "UML-Diagramm, das eine Menge von Use Cases (Ellipsen) und die mit dem System interagierenden externen Aktoren zeigt. Ein Use Case ist eine generische Beschreibung einer ganzen Transaktion, an der mehrere Aktoren beteiligt sind.",
+        "- Abhängigkeiten/Assoziationen zwischen Use Cases sowie Generalisierung darstellbar",
+        {
+          "merke": "'A use case is a snapshot of one aspect of your system' – die Summe aller Use Cases ergibt das externe Bild des Systems."
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "sequenzdiagramm": {
+      "titel": "Sequenzdiagramm",
+      "aliase": [
+        "Sequence Diagram"
+      ],
+      "inhalt": [
+        "UML-Verhaltensdiagramm, das ein Szenario durch die Interaktionen zwischen Objekten in zeitlicher Abfolge beschreibt. Objekte (keine Klassen!) sind vertikale Balken; Nachrichten sind horizontale Pfeile vom Sender zum Empfänger; Aktivierungen zeigen aktive Phasen.",
+        "- Guard [Boolean Test]: Bedingung, die vor dem Senden einer Nachricht erfüllt sein muss",
+        "- Alternativen, Asynchronität und (optionale) Return-Statements darstellbar",
+        {
+          "merke": "Ein Szenario ist eine Instanz eines Use Case – ein konkretes Beispiel, ohne Sonderfälle/Bedingungen."
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "zustandsdiagramm-statechart": {
+      "titel": "Zustandsdiagramm (Statechart)",
+      "aliase": [
+        "Statechart",
+        "Zustandsdiagramm"
+      ],
+      "inhalt": [
+        "UML-Diagramm, das die zeitliche Entwicklung eines Objekts einer Klasse in Abhängigkeit von Ereignissen beschreibt.",
+        {
+          "tabelle": [
+            [
+              "Begriff",
+              "Bedeutung"
+            ],
+            [
+              "Zustand",
+              "Zeitperiode, in der ein Objekt auf ein Ereignis wartet (abgerundete Box)"
+            ],
+            [
+              "Event",
+              "atomare, asynchrone Nachricht; kann eine Transition auslösen"
+            ],
+            [
+              "Transition",
+              "Antwort auf ein Ereignis: event(args) [condition] / aktion"
+            ],
+            [
+              "Operation",
+              "atomare Aktion durch eine Transition"
+            ],
+            [
+              "Aktivität",
+              "laufende Operation während eines Zustands (do)"
+            ]
+          ]
+        },
+        {
+          "merke": "Externe Transitionen wechseln den Zustand; interne Transitionen laufen ohne Zustandswechsel. Zustände können geschachtelt sein (nested statecharts)."
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "drei-perspektiven": {
+      "titel": "Drei Perspektiven",
+      "aliase": [
+        "UML-Perspektiven"
+      ],
+      "inhalt": [
+        "Drei Perspektiven beim Erstellen von UML-Diagrammen (nach UML Distilled):",
+        {
+          "tabelle": [
+            [
+              "Perspektive",
+              "Fokus"
+            ],
+            [
+              "Konzeptionell",
+              "Domänenkonzepte; ignoriert Softwarebelange"
+            ],
+            [
+              "Spezifikation",
+              "sichtbare Interfaces und Verhalten; ignoriert interne Implementierung"
+            ],
+            [
+              "Implementierung",
+              "Implementierungsentscheidungen; am häufigsten, aber am wenigsten nützlich"
+            ]
+          ]
+        },
+        {
+          "hinweis": "Quelle: UML (Kapitel 17)"
+        }
+      ]
+    },
+    "design-pattern": {
+      "titel": "Design Pattern",
+      "aliase": [
+        "Entwurfsmuster",
+        "Design Patterns"
+      ],
+      "bedeutungen": [
+        {
+          "fach": null,
+          "inhalt": [
+            "Ein Entwurfsmuster beschreibt ein wiederkehrendes Problem im Entwurf eines Softwaresystems und den Kern seiner Lösung – als Triple aus Kontext, Problem und Lösung. Muster werden entdeckt (Best Practice), nicht erfunden.",
+            "Nutzen:",
+            "- gemeinsame Sprache für Entwickler (bessere Kommunikation)",
+            "- erprobte Lösungen → produktiver, flexibler, wiederverwendbarer Code",
+            "- folgen OOP-Prinzipien: Design nach Schnittstellen, Komposition vor Vererbung, Variabilität kapseln",
+            {
+              "merke": "GoF-Beschreibungsschema u.a.: Name, Zweck, Motivation, Anwendbarkeit, Struktur, Teilnehmer, Konsequenzen, Beispielcode."
+            },
+            {
+              "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+            }
+          ]
+        },
+        {
+          "fach": "Better Developers",
+          "inhalt": [
+            "Aus Python-Sicht: eine benannte, wiederkehrende **Anordnung von Objekten** – nicht eine Datenstruktur und nicht ein Stück Code zum Abschreiben. Wiederverwendet wird die Idee, nicht die Umsetzung.",
+            {
+              "tabelle": [
+                [
+                  "Gruppe",
+                  "worum es geht",
+                  "Beispiele"
+                ],
+                [
+                  "erzeugend",
+                  "wie Objekte entstehen",
+                  "Fabrikmethode, Prototyp, Singleton"
+                ],
+                [
+                  "strukturell",
+                  "wie aus einfachen Objekten größere werden",
+                  "Adapter, Proxy, Fassade, Dekorierer"
+                ],
+                [
+                  "verhaltensbezogen",
+                  "wie Objekte sich verständigen",
+                  "Iterator, Strategie, Beobachter, Schablone, Zuständigkeitskette, Besucher"
+                ]
+              ]
+            },
+            "In Python schrumpfen viele Umsetzungen erheblich, weil Funktionen und Klassen selbst Objekte sind und in ein Dict passen: Aus der Strategie wird eine Verteilungstabelle, aus der Fabrikmethode ein Dict von Klassen.",
+            {
+              "achtung": "Die klassischen Umsetzungen stammen aus Sprachen, in denen Vererbung und Zusammensetzung die einzigen Mittel sind, Objekte zu verbinden. Wer sie unbesehen überträgt, schreibt Java in Python – drei zustandslose Klassen, die je eine Funktion tragen, sind hier kein guter Entwurf."
+            },
+            {
+              "merke": "Der bleibende Wert liegt im Wort: „Das ist ein Proxy“ ersetzt einen Absatz Erklärung. Anwenden muss man das Muster deshalb nicht."
+            }
+          ],
+          "kapitel": [
+            157
+          ]
+        }
+      ]
+    },
+    "gof-klassifikation": {
+      "titel": "GoF-Klassifikation",
+      "aliase": [
+        "GoF",
+        "Gang of Four"
+      ],
+      "inhalt": [
+        "Die 'Gang of Four' (Gamma, Helm, Johnson, Vlissides) klassifiziert Entwurfsmuster nach Zweck und Anwendungsbereich.",
+        {
+          "tabelle": [
+            [
+              "Zweck",
+              "hilft bei"
+            ],
+            [
+              "Creational",
+              "Objekterstellung (z.B. Factory Method, Singleton)"
+            ],
+            [
+              "Structural",
+              "Komposition von Klassen/Objekten (z.B. Adapter, Decorator)"
+            ],
+            [
+              "Behavioral",
+              "Interaktion/Verhalten (z.B. Observer, Iterator, Visitor)"
+            ]
+          ]
+        },
+        {
+          "merke": "Anwendungsbereich: Class Patterns (Beziehung Klasse↔Subklasse, Vererbung) vs. Object Patterns (Beziehung zwischen Objekten, Komposition)."
+        },
+        {
+          "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+        }
+      ]
+    },
+    "adapter": {
+      "titel": "Adapter",
+      "aliase": [
+        "Wrapper"
+      ],
+      "inhalt": [
+        "Structural Pattern: konvertiert das Interface einer existierenden Klasse (Dienst) in das vom Klienten erwartete Interface (Ziel), sodass sonst inkompatible Klassen zusammenarbeiten. Auch 'Wrapper' genannt.",
+        "Zwei Varianten:",
+        "- Klassen-Adapter: über (Mehrfach-)Vererbung (in Java: Ziel als Interface)",
+        "- Objekt-Adapter: über Delegation – der Adapter hält eine Referenz auf den Dienst und leitet Aufrufe weiter",
+        {
+          "beispiel": "Einen Stack (Ziel) mit den Methoden einer generischen List (Dienst) realisieren."
+        },
+        {
+          "merke": "Verwandt: Decorator (ergänzt Funktionalität ohne Interface-Änderung), Bridge (trennt Interface und Implementierung)."
+        },
+        {
+          "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+        }
+      ]
+    },
+    "decorator": {
+      "titel": "Decorator",
+      "aliase": [
+        "Dekorierer"
+      ],
+      "inhalt": [
+        "Structural Pattern: fügt einem Objekt dynamisch (zur Laufzeit) Funktionalität hinzu – flexibler als statische Vererbung. Der Decorator hat dieselbe Schnittstelle wie das dekorierte Objekt, wird davorgeschaltet und leitet Aufrufe weiter oder verarbeitet sie selbst.",
+        "- vermeidet eine Klassenexplosion bei vielen optionalen Feature-Kombinationen",
+        "- anwendbar, wenn Erweiterungen optional sind und Vererbung unpraktisch wäre",
+        {
+          "achtung": "Nachteile: viele kleine Objekte; 'Objektschizophrenie' (ein Objekt aus mehreren zusammengesetzt)."
+        },
+        {
+          "beispiel": "Java java.io: new GzipInputStream(new BufferedInputStream(new FileInputStream(...)))."
+        },
+        {
+          "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+        }
+      ]
+    },
+    "observer": {
+      "titel": "Observer",
+      "aliase": [
+        "Publish-Subscribe",
+        "Beobachter"
+      ],
+      "inhalt": [
+        "Behavioral Pattern: Ein Subject verwaltet eine Liste abhängiger Observer und benachrichtigt sie automatisch über Änderungen (Publish-Subscribe). Schlüsselbaustein der MVC-Architektur.",
+        "Ablauf: Observer bekundet Interesse (register) → Subject merkt sich Interessenten → bei einem Event informiert es alle (notify/update).",
+        {
+          "code": "interface IObserver { void update(String message); }\ninterface ISubject {\n  void registerObserver(IObserver o);\n  void removeObserver(IObserver o);\n  void notifyObservers();\n}",
+          "label": "Java",
+          "lang": "java"
+        },
+        {
+          "merke": "Lose Kopplung (Subject kennt nur das Observer-Interface) und Broadcast-Kommunikation; Mitteilungen können sich aufschaukeln."
+        },
+        {
+          "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+        }
+      ]
+    },
+    "visitor": {
+      "titel": "Visitor",
+      "aliase": [
+        "Besucher"
+      ],
+      "inhalt": [
+        "Behavioral Pattern: trennt einen Algorithmus von der Datenstruktur, auf der er arbeitet. So lassen sich neue Operationen auf eine bestehende Objektstruktur anwenden, ohne deren Klassen zu ändern.",
+        "Anwendbar, wenn: viele Klassen vorliegen, die Klassenmenge stabil ist und man neue, klassenabhängige Operationen hinzufügen will.",
+        {
+          "merke": "Vorteil: neue Operationen leicht hinzufügbar (in einem Visitor gebündelt). Nachteil: neue Elemente/Klassen hinzuzufügen ist schwierig (jeder Visitor muss erweitert werden); Elemente brauchen ein accept-Interface."
+        },
+        {
+          "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+        }
+      ]
+    },
+    "iterator": {
+      "titel": "Iterator",
+      "aliase": [
+        "Cursor (Pattern)"
+      ],
+      "bedeutungen": [
+        {
+          "fach": null,
+          "inhalt": [
+            "Behavioral Pattern: ermöglicht den sequentiellen Zugriff auf die Elemente einer Sammlung (Aggregate), ohne deren interne Struktur zu kennen. Auch 'Cursor' genannt.",
+            "Struktur: Aggregate (Sammlung) mit createIterator(); der ConcreteIterator implementiert das Iterator-Interface (hasNext, next, remove).",
+            {
+              "code": "interface IIterator {\n  boolean hasNext();\n  Object next();\n  void remove();\n}",
+              "label": "Java",
+              "lang": "java"
+            },
+            {
+              "achtung": "Ändert sich die Sammlung während der Iteration, kann es zu Fehlern kommen."
+            },
+            {
+              "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+            }
+          ]
+        },
+        {
+          "fach": "Better Developers",
+          "inhalt": [
+            "In Python ein Objekt mit den Methoden `__next__` und `__iter__`, das den **Zustand eines Durchlaufs** hält: Es weiß, welches Element als Nächstes kommt, und meldet mit `StopIteration`, dass Schluss ist.",
+            "Zu unterscheiden vom **iterierbaren** Objekt, das den Durchlauf nur ermöglicht:",
+            {
+              "tabelle": [
+                [
+                  "",
+                  "iterierbar (Iterable)",
+                  "Iterator"
+                ],
+                [
+                  "Methode",
+                  "`__iter__`",
+                  "`__next__` (und `__iter__`, das `self` liefert)"
+                ],
+                [
+                  "Beispiel",
+                  "Liste, Dict, Zeichenkette",
+                  "das Ergebnis von `iter(liste)`"
+                ],
+                [
+                  "mehrfach durchlaufbar",
+                  "ja – jedes `iter` liefert einen neuen Iterator",
+                  "nein – er ist danach erschöpft"
+                ]
+              ]
+            },
+            {
+              "code": ">>> zahlen = [1, 2, 3]\n>>> iter(zahlen) is iter(zahlen)\nFalse                      # jedes Mal ein neuer Iterator\n>>> g = (n for n in zahlen)\n>>> iter(g) is g\nTrue                       # ein Generator ist sein eigener Iterator",
+              "lang": "python"
+            },
+            {
+              "hinweis": "Dateien verhalten sich wie Generatoren – auch sie sind ihr eigener Iterator. Deshalb bleibt eine zweite `for`-Schleife über dieselbe geöffnete Datei leer."
+            }
+          ],
+          "kapitel": [
+            136
+          ]
+        }
+      ]
+    },
+    "prinzipien-hinter-patterns": {
+      "titel": "Prinzipien hinter Patterns",
+      "aliase": [],
+      "inhalt": [
+        "Entwurfsmuster sind Ausdruck fundamentaler OOP-Design-Prinzipien – wer die Prinzipien versteht, setzt Muster gezielt ein, statt sie auswendig zu lernen.",
+        "- Design nach Schnittstellen (program to an interface, not an implementation)",
+        "- Komposition vor Vererbung bevorzugen",
+        "- Variabilität finden und kapseln (encapsulate what varies)",
+        "- Design-Ziele: Modularität, explizite Interfaces, Information Hiding, lose Kopplung",
+        {
+          "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+        }
+      ]
+    },
+    "anti-pattern": {
+      "titel": "Anti-Pattern",
+      "aliase": [
+        "Antipattern"
+      ],
+      "inhalt": [
+        "Ein Anti-Pattern beschreibt eine verbreitete, aber schlechte Lösung für ein wiederkehrendes Problem – samt einer besseren Alternative. Es erklärt, WIE/WARUM es zur schlechten Lösung kam (Wirkketten) und welche Symptome nach außen sichtbar werden.",
+        "Beispiele für Symptome: 'Wozu ist diese Klasse da?', Doku und Code passen nicht zusammen, steigende Fehlerrate, Performance-Einbruch ab N Einträgen.",
+        {
+          "merke": "Bekannte Anti-Patterns: The Blob (God Class), Lava Flow (Dead Code), Spaghetti Code, Action at a Distance, zirkuläre Abhängigkeiten."
+        },
+        {
+          "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+        }
+      ]
+    },
+    "the-blob-god-class": {
+      "titel": "The Blob (God Class)",
+      "aliase": [
+        "God Class",
+        "Gottklasse"
+      ],
+      "inhalt": [
+        "Anti-Pattern: eine einzige Klasse zieht zu viel Funktionalität an sich ('das Herzstück der Architektur'), während andere Klassen verkümmern. Entsteht durch Eile/Faulheit.",
+        "Symptome:",
+        "- sehr viele, sehr unterschiedliche Methoden in einer Klasse",
+        "- Verbindung zu vielen anderen Klassen, die selbst kaum Methoden haben",
+        "- zu komplex zum Testen und Wiederverwenden",
+        {
+          "merke": "Lösung: Refaktorisierung anhand der Verantwortlichkeiten – zusammengehörige Attribute/Methoden gruppieren und in passende (umgebende) Klassen auslagern."
+        },
+        {
+          "hinweis": "Quelle: Design Patterns (Kapitel 18)"
+        }
+      ]
+    },
+    "interne-vs-externe-qualität": {
+      "titel": "Interne vs. externe Qualität",
+      "aliase": [
+        "interne Qualität",
+        "externe Qualität"
+      ],
+      "inhalt": [
+        "Zwei Sichten auf Softwarequalität:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "interne Qualität",
+              "externe Qualität"
+            ],
+            [
+              "betrifft",
+              "Prozess/Code (Entwicklersicht)",
+              "Produkt (Kundensicht)"
+            ],
+            [
+              "Beispiele",
+              "Erweiterbarkeit, Wartbarkeit, Lesbarkeit, Kopplung/Kohäsion, Wiederverwendbarkeit (= Modularität)",
+              "Korrektheit, Benutzbarkeit, Ressourcenverbrauch, rechtliche Beschränkungen"
+            ]
+          ]
+        },
+        {
+          "merke": "Schlechte interne Qualität = hohe technische Schulden → langsamere Weiterentwicklung. Ein Qualitätsprozess ist notwendige Bedingung für ein Qualitätsprodukt."
+        },
+        {
+          "hinweis": "Quelle: Softwarequalität (Kapitel 19)"
+        }
+      ]
+    },
+    "kopplung": {
+      "titel": "Kopplung",
+      "aliase": [
+        "Coupling"
+      ],
+      "inhalt": [
+        "Maß für die Stärke der Verbindungen zwischen Systemkomponenten. Enge (tight) Kopplung = starke gegenseitige Abhängigkeit / viel Kommunikation; lose (loose) Kopplung = wenige Abhängigkeiten.",
+        {
+          "merke": "Lose Kopplung ist besser: Änderungen in einer Komponente wirken sich seltener auf andere aus → bessere Wartbarkeit und Anpassbarkeit. Anzustreben zusammen mit hoher Kohäsion."
+        },
+        {
+          "hinweis": "Quelle: Softwarequalität (Kapitel 19)"
+        }
+      ]
+    },
+    "kohäsion": {
+      "titel": "Kohäsion",
+      "aliase": [
+        "Cohesion"
+      ],
+      "inhalt": [
+        "Maß dafür, wie gut die Teile einer Komponente zusammengehören. Schwache Kohäsion: Teile nur wegen ähnlicher Funktion gruppiert (z.B. java.lang.Math); starke Kohäsion: alle Teile dienen einer Funktionalität (z.B. java.lang.String).",
+        {
+          "merke": "Starke Kohäsion ist besser: Sie begrenzt das Ausmaß von Änderungen auf wenige Komponenten → bessere Wartbarkeit. Ziel guten Designs: hohe Kohäsion + lose Kopplung."
+        },
+        {
+          "hinweis": "Quelle: Softwarequalität (Kapitel 19)"
+        }
+      ]
+    },
+    "5-kriterien-für-modulares-design": {
+      "titel": "5 Kriterien für modulares Design",
+      "aliase": [
+        "modulares Design"
+      ],
+      "inhalt": [
+        "Fünf Kriterien (nach Meyer), an denen sich Modularität – das Ziel guten Designs – bemisst:",
+        {
+          "tabelle": [
+            [
+              "Kriterium",
+              "Bedeutung"
+            ],
+            [
+              "Decomposability",
+              "Problem in unabhängige Teilprobleme zerlegbar (Top-Down)"
+            ],
+            [
+              "Composability",
+              "Komponenten beliebig (auch domänenübergreifend) kombinierbar"
+            ],
+            [
+              "Understandability",
+              "jedes Modul für sich verständlich"
+            ],
+            [
+              "Continuity",
+              "kleine Spezifikationsänderung betrifft nur wenige Module"
+            ],
+            [
+              "Protection",
+              "abnormales Verhalten bleibt im Modul"
+            ]
+          ]
+        },
+        {
+          "merke": "Dazu fünf Regeln: Direct Mapping, Few Interfaces, Small Interfaces, Explicit Interfaces, Information Hiding."
+        },
+        {
+          "hinweis": "Quelle: Softwarequalität (Kapitel 19)"
+        }
+      ]
+    },
+    "modular-continuity": {
+      "titel": "Modular Continuity",
+      "aliase": [
+        "Continuity"
+      ],
+      "inhalt": [
+        "Eines der fünf Modularitätskriterien: Eine kleine Änderung der Problemspezifikation soll nur ein bzw. möglichst wenige Module betreffen – keine 'Änderungswellen' durch das ganze System.",
+        "- Änderungen entlang stabiler Designentscheidungen isolieren",
+        {
+          "tabelle": [
+            [
+              "gut",
+              "schlecht (Gegenbeispiel)"
+            ],
+            [
+              "symbolische Konstanten",
+              "Magic Numbers"
+            ],
+            [
+              "Datendarstellung hinter Interface kapseln",
+              "(zu viele) globale Variablen"
+            ]
+          ]
+        },
+        {
+          "beispiel": "Typische Änderungen: Steuersatz, Datenformat, Grenzwerte, Speicherstrategie."
+        },
+        {
+          "hinweis": "Quelle: Softwarequalität (Kapitel 19)"
+        }
+      ]
+    },
+    "solid": {
+      "titel": "SOLID",
+      "aliase": [
+        "SOLID-Prinzipien"
+      ],
+      "inhalt": [
+        "Fünf Prinzipien für gutes objektorientiertes Design – Ziel: verständlichere, flexiblere, wartbarere Software.",
+        {
+          "tabelle": [
+            [
+              "Prinzip",
+              "Kurz"
+            ],
+            [
+              "Single Responsibility",
+              "jede Einheit hat genau eine Verantwortung"
+            ],
+            [
+              "Open-Closed",
+              "offen für Erweiterung, geschlossen für Modifikation"
+            ],
+            [
+              "Liskov Substitution",
+              "Subtyp überall für den Obertyp einsetzbar"
+            ],
+            [
+              "Interface Segregation",
+              "viele kleine statt großer Interfaces"
+            ],
+            [
+              "Dependency Inversion",
+              "von Abstraktionen abhängen, nicht von Details"
+            ]
+          ]
+        },
+        {
+          "hinweis": "Quelle: Softwarequalität (Kapitel 19)"
+        }
+      ]
+    },
+    "software-metriken": {
+      "titel": "Software-Metriken",
+      "aliase": [
+        "Softwaremetriken"
+      ],
+      "inhalt": [
+        "Quantitative Maße über Software ('You can't control what you can't measure', DeMarco). Beispiele: Lines of Code, Bugs/LoC, Comment Density, zyklomatische Komplexität (linear unabhängige Pfade), Halstead-Maße, Test Coverage, Abstractness (Anteil abstrakter Klassen).",
+        {
+          "achtung": "Metriken sind objektiv, aber oft wenig aussagekräftig: Was sagt eine zyklomatische Komplexität von 12 über Qualität? Häufig unklar, ob eine Metrik mit einem sinnvollen Qualitätskriterium zusammenhängt – mit Vorsicht (und Kosten) einsetzen."
+        },
+        {
+          "merke": "Besser für Qualität: Vergleich mit bewährten Designs/Patterns, Suche nach Code Smells/Anti-Patterns, Tests, Code Reviews, Verifikation, Nutzerstudien."
+        },
+        {
+          "hinweis": "Quelle: Softwarequalität (Kapitel 19)"
+        }
+      ]
+    },
+    "code-smell": {
+      "titel": "Code Smell",
+      "aliase": [
+        "Code Smells"
+      ],
+      "inhalt": [
+        "Jedes Symptom im Quelltext, das auf ein größeres Problem (z.B. ein Anti-Pattern) hinweist. Ein Code Smell ist nicht zwingend schlechter Code – jeweils prüfen, ob er wirklich behoben werden muss.",
+        "Typische Code Smells:",
+        "- duplizierter Code",
+        "- lange Methode/Klasse",
+        "- High Coupling / Low Cohesion",
+        "- Shotgun Surgery (eine Änderung erzwingt viele kleine Änderungen an vielen Stellen)",
+        {
+          "hinweis": "Quelle: Softwarequalität (Kapitel 19)"
+        }
+      ]
+    },
+    "ziel-und-grenze-des-testens": {
+      "titel": "Ziel und Grenze des Testens",
+      "aliase": [],
+      "inhalt": [
+        "Testen soll Fehler finden, Vertrauen in die Software herstellen und sicherstellen, dass die Anforderungen erfüllt sind und keine Seiteneffekte auftreten. Ein erfolgreicher Test findet einen Fehler.",
+        {
+          "merke": "'Program testing can be a very effective way to show the presence of bugs, but is hopelessly inadequate for showing their absence.' (Dijkstra)"
+        },
+        "Grenze: Keine Fehler im Test heißt entweder 'es gibt keine' oder 'die Testfälle sind unvollständig'. 100%-Abdeckung ist praktisch unmöglich → ergänzend Reviews und Verifikation.",
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "black-box-vs-white-box": {
+      "titel": "Black-Box vs. White-Box",
+      "aliase": [
+        "Black-Box-Test",
+        "White-Box-Test"
+      ],
+      "inhalt": [
+        "Zwei grundlegende Teststrategien:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "Black-Box",
+              "White-Box (Glass-Box)"
+            ],
+            [
+              "Sicht",
+              "ohne Code, nur Ein-/Ausgaben",
+              "Code wird betrachtet"
+            ],
+            [
+              "Idee",
+              "Funktionalität gegen Spezifikation prüfen",
+              "Anweisungen/Pfade systematisch ausführen"
+            ],
+            [
+              "findet",
+              "fehlende/falsche Funktion, Schnittstellenfehler",
+              "Logikfehler in Ausführungspfaden"
+            ]
+          ]
+        },
+        {
+          "merke": "Black-Box-Techniken: Äquivalenzklassen, Grenzwerte. White-Box: Überdeckungskriterien (C0–C4). Beide ergänzen sich; da Entwickler oft 'ihr' erwartetes Verhalten testen, sind fremde Tester wichtig."
+        },
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "äquivalenzklassen--grenzwerte": {
+      "titel": "Äquivalenzklassen & Grenzwerte",
+      "aliase": [
+        "Äquivalenzklasse",
+        "Grenzwertanalyse"
+      ],
+      "inhalt": [
+        "Zwei Black-Box-Techniken zur Auswahl von Testdaten, da nicht alles getestet werden kann.",
+        "- Äquivalenzklassen: Eingaben in Klassen mit gleichartigem Verhalten einteilen und je Klasse einen Wert testen – inkl. ungültiger Klassen (z.B. <100, 100–999, >999)",
+        "- Grenzwertanalyse: gerade die Werte an den Intervallgrenzen testen (below/at/above Min und Max), da dort oft Fehler auftreten (z.B. ArrayIndexOutOfBounds)",
+        {
+          "merke": "Ergänzend Erfahrung/Heuristik (Sonderzeichen, Umlaute) und einfache, im Kopf nachrechenbare Testdaten verwenden."
+        },
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "überdeckungskriterien-white-box": {
+      "titel": "Überdeckungskriterien (White-Box)",
+      "aliase": [
+        "Überdeckung",
+        "Coverage",
+        "Kontrollflussgraph"
+      ],
+      "inhalt": [
+        "Kontrollflussorientierte White-Box-Kriterien, definiert auf dem Kontrollflussgraphen G=(V,E) (Basisblöcke und gerichtete Kontrollflüsse):",
+        {
+          "tabelle": [
+            [
+              "Kriterium",
+              "fordert"
+            ],
+            [
+              "C0 Anweisungsüberdeckung",
+              "jede Anweisung mind. einmal"
+            ],
+            [
+              "C1 Zweig-/Kantenüberdeckung",
+              "jede Kante (jeder Zweig) mind. einmal"
+            ],
+            [
+              "C2/C3 Bedingungsüberdeckung",
+              "Teilbedingungen bzw. alle Wahrheitskombinationen true/false"
+            ],
+            [
+              "C4 Pfadüberdeckung",
+              "alle Pfade vom Start zum Ende"
+            ]
+          ]
+        },
+        {
+          "merke": "C1 schließt C0 ein. Pfadüberdeckung ist meist unpraktikabel (zu viele Pfade, Schleifen) – nur für kritische Module; die zyklomatische Komplexität misst die Pfadzahl."
+        },
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "test-driven-development-tdd": {
+      "titel": "Test-Driven Development (TDD)",
+      "aliase": [
+        "TDD",
+        "Test-Driven Development"
+      ],
+      "inhalt": [
+        "Evolutionärer Ansatz, der Test-first-Design und Refactoring kombiniert: Der Test wird vor dem zugehörigen Code geschrieben.",
+        "Prinzipien:",
+        "- sehr kleine Schritte: ein Test + eine kleine Code-Einheit zugleich",
+        "- keine Zeile Produktivcode ohne vorherigen Test",
+        "- ist ein Test vorhanden, wird er zum Laufen gebracht",
+        {
+          "merke": "'If it's worth building, it's worth testing.' Nebeneffekt: kontinuierliche Verbesserung des Designs (umgekehrter Entwicklungsansatz)."
+        },
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "teststufen": {
+      "titel": "Teststufen",
+      "aliase": [
+        "Testverfahren",
+        "Teststufe",
+        "End-to-End-Test",
+        "Funktionstest",
+        "Unit-Test"
+      ],
+      "inhalt": [
+        "Die Ebenen automatisierter Tests, von klein nach groß:",
+        {
+          "tabelle": [
+            [
+              "Stufe",
+              "Gegenstand"
+            ],
+            [
+              "Unit-Test",
+              "einzelne Module/Funktionen (Stubs/Mocks für Abhängigkeiten)"
+            ],
+            [
+              "Integrationstest",
+              "Zusammenspiel mehrerer Module (Top-down/Bottom-up, Black-Box)"
+            ],
+            [
+              "System-Test",
+              "gesamtes System gegen Anforderungen (Black-Box, oft separates Team)"
+            ],
+            [
+              "Acceptance-Test",
+              "Kunde prüft mit echten Daten (Alpha-/Beta-Test)"
+            ]
+          ]
+        },
+        {
+          "merke": "Die Fehlerfundrate steigt mit der Stufe (Unit ~30%, Integration ~35%, System ~40%, Beta bis ~75%). Unit-Tests z.B. mit JUnit (@Test, assertEquals)."
+        },
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "regressionstest": {
+      "titel": "Regressionstest",
+      "aliase": [
+        "Regression Test"
+      ],
+      "inhalt": [
+        "Nach jeder Änderung werden alle Testfälle erneut ausgeführt, um sicherzustellen, dass zuvor funktionierende Teile weiterhin funktionieren (keine neuen Fehler durch Commits).",
+        "- Tests müssen deterministisch und wiederholbar sein",
+        "- sollten möglichst die gesamte Funktionalität abdecken (jedes Interface, jeden Grenzfall)",
+        {
+          "merke": "Oft an Nightly/Daily Builds gekoppelt ('Treat the daily build as the heartbeat of the project') und zentral in CI/CD."
+        },
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "verifikation-vs-validation": {
+      "titel": "Verifikation vs. Validation",
+      "aliase": [
+        "Verifikation",
+        "Validation",
+        "Validierung"
+      ],
+      "inhalt": [
+        "Zwei komplementäre Qualitätsfragen:",
+        {
+          "tabelle": [
+            [
+              "Frage",
+              "Verifikation",
+              "Validation"
+            ],
+            [
+              "Leitfrage",
+              "Bauen wir das Produkt richtig?",
+              "Bauen wir das richtige Produkt?"
+            ],
+            [
+              "Maßstab",
+              "die Spezifikation",
+              "die Nutzererwartungen"
+            ]
+          ]
+        },
+        {
+          "merke": "Statische Verifikation (ohne Ausführung): Programminspektionen, statische Analyse, mathematisch-basierte Verifikation (Model Checking, JML, Runtime Assertions, deduktive Verifikation). Reihenfolge: erst Review, dann Testen, dann Verifikation."
+        },
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "code-review": {
+      "titel": "Code Review",
+      "aliase": [
+        "Code Reviews",
+        "Code-Review"
+      ],
+      "inhalt": [
+        "Begutachtung von Artefakten durch andere Personen (Peers) – findet Fehler UND deren Ursache in einem Schritt (anders als Testen).",
+        "Techniken:",
+        {
+          "tabelle": [
+            [
+              "Technik",
+              "Merkmal"
+            ],
+            [
+              "Pair Programming",
+              "zwei am Rechner; eine schreibt, eine prüft"
+            ],
+            [
+              "Walkthrough",
+              "Entwickler führt durch den Code"
+            ],
+            [
+              "Inspection",
+              "Team prüft ausgewählte Aspekte (Moderator)"
+            ],
+            [
+              "Formal Technical Review",
+              "unabhängiges Team, fester Ablauf, Bericht"
+            ]
+          ]
+        },
+        {
+          "merke": "Gute Pull Requests: klarer Titel + Link, Kontext/Kritikalität, strukturierte Änderungsliste, Testing-Hinweis. Pre-Commit für kritischen, Post-Commit für trivialen Code. 'Review den Code, nicht die Entwicklerin.'"
+        },
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "devops": {
+      "titel": "DevOps",
+      "aliase": [],
+      "inhalt": [
+        "Sammlung technischer Methoden und kultureller Werte, die die Lücke zwischen Softwareentwicklung (Dev) und Betrieb (Ops: Administration, Wartung, Monitoring) schließt. Durch Automatisierung werden Integrations-, Liefer- und Wartungsprozesse beschleunigt.",
+        "Ziele/Prinzipien:",
+        "- Qualität von Anfang an, alle sind verantwortlich, kontinuierliche Verbesserung",
+        "- kleine Schritte, kurze Feedbackschleifen, 'automatisiere alles, was du automatisieren kannst'",
+        "- 'You build it, you run it' – ein Team für Entwicklung und Betrieb",
+        {
+          "merke": "Umgesetzt über Praktiken wie CI, CD/Deployment und Infrastructure-as-Code."
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "continuous-integration-ci": {
+      "titel": "Continuous Integration (CI)",
+      "aliase": [
+        "CI"
+      ],
+      "inhalt": [
+        "Sammlung von Praktiken zur Erleichterung und Automatisierung des Zusammenführens unterschiedlicher Codeänderungen von mehreren Beteiligten in ein einziges Softwareprojekt – vermeidet 'Merge Hell' und spät auftretende kumulative Bugs.",
+        {
+          "merke": "Ohne CI zeigt sich der Integrationsaufwand erst spät: Merge Hell (Code ist oft Tage bis Monate alt, Schnittstellen unklar), kumulative Bugs (entstehen erst durchs Zusammenspiel vorher isoliert getesteter Komponenten) und spätes Stakeholder-Feedback, da vor der Integration keine gemeinsame lauffähige Version existiert."
+        },
+        "9 Praktiken von CI:",
+        "1. ein zentrales Repository für den Quellcode",
+        "2. automatisiertes Bauen (Build) der Anwendung",
+        "3. automatisiertes Testen der Anwendung, mit einer Testsuite, die möglichst große Teile der Codebasis abdeckt",
+        "4. jede Entwicklerin committet täglich auf den Trunk/Main-Branch (siehe Trunk Based Development)",
+        "5. bei jedem Commit wird der Main-Branch auf einer Integrationsmaschine gebaut und getestet",
+        "6. das Bauen geht schnell, Entwicklerinnen erhalten schnelles Feedback",
+        "7. kaputte Builds werden sofort gefixt oder rückgängig gemacht (\"Fix or Revert\")",
+        "8. alle sehen den aktuellen Build-Status (CI-Server-Frontend)",
+        "9. getestet wird in einem Klon der Produktionsumgebung (gleiches Betriebssystem, gleiche Bibliotheksversionen – häufig per Virtualisierung/Containerisierung) und die Anwendung wird nur einmal gebaut und in den folgenden Schritten wiederverwendet",
+        {
+          "beispiel": "Zitat von Martin Fowler zum Ziel automatisierten Bauens: \"Anyone should be able to bring in a virgin machine, check the sources out of the repository, issue a single command, and have a running system on their machine.\""
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "continuous-delivery-cd": {
+      "titel": "Continuous Delivery (CD)",
+      "aliase": [
+        "CD",
+        "Continuous Delivery"
+      ],
+      "inhalt": [
+        "Setzt dort an, wo CI endet: Ziel ist, dass jederzeit eine funktionsfähige Version deploybar ist. An die CI-Pipeline schließt ein automatisches Deployment in eine Staging-Umgebung an; das Deployment in Produktion wird manuell ausgelöst.",
+        "Voraussetzungen: Continuous Integration, Continuous Testing (automatisiert bei jedem Commit, auch lokal lauffähig) und umfassendes Konfigurationsmanagement (im Repository).",
+        {
+          "merke": "Abgrenzung zu Continuous Deployment: dort entfällt der manuelle Schritt."
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "continuous-deployment": {
+      "titel": "Continuous Deployment",
+      "aliase": [],
+      "inhalt": [
+        "Erweiterung von Continuous Delivery: Jeder erfolgreiche Build wird ohne manuelle Überprüfung automatisch in die Produktionsumgebung deployt.",
+        {
+          "merke": "Erfordert sehr hohes Vertrauen in die Testsuite und die automatisierten Prozesse. Unterschied zu Continuous Delivery: dort ist der letzte Schritt (Prod-Deployment) manuell."
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "trunk-based-development": {
+      "titel": "Trunk Based Development",
+      "aliase": [
+        "Trunk-Based Development"
+      ],
+      "inhalt": [
+        "Branching-Strategie für CI: Das ganze Team entwickelt in kleinen Commits direkt auf dem Trunk/Main-Branch oder auf sehr kurzlebigen Feature-Branches.",
+        "- unfertige Features hinter Feature-Toggles/-Flags verstecken",
+        "- Release-Branches kurzlebig oder durch Release-Tags ersetzt",
+        {
+          "merke": "Skaliert auch sehr groß (Google: 15 Mio. LoC, >25.000 Entwickler, ein Repository). Voraussetzung für tägliches Integrieren in CI."
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "docker": {
+      "titel": "Docker",
+      "aliase": [],
+      "inhalt": [
+        "Offene Plattform zum Erstellen, Ausführen und Verwalten von Anwendungen mit Hilfe von Containern. Ein Container verpackt eine Anwendung mit allen Abhängigkeiten standardisiert, sodass sie überall (mit Container-Engine) lauffähig ist.",
+        {
+          "merke": "Unterschied zur VM: Docker-Container virtualisieren auf Betriebssystemebene und teilen sich den OS-Kernel (isolierte Umgebung); VMs virtualisieren Hardware. In CI/CD genutzt, um Test-/Produktivumgebungen exakt zu replizieren."
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "docker-kernkonzepte": {
+      "titel": "Docker-Kernkonzepte",
+      "aliase": [],
+      "inhalt": [
+        "Die zentralen Docker-Begriffe:",
+        {
+          "tabelle": [
+            [
+              "Begriff",
+              "Bedeutung"
+            ],
+            [
+              "Dockerfile",
+              "Textdatei mit Anweisungen zum Erstellen eines Images"
+            ],
+            [
+              "Image",
+              "unveränderliche Momentaufnahme von Anwendung + Umgebung"
+            ],
+            [
+              "Container",
+              "laufende Instanz eines Images (isoliert)"
+            ],
+            [
+              "Docker Engine",
+              "Laufzeit-/Verwaltungsumgebung"
+            ],
+            [
+              "Registry",
+              "Speicher/Verteilung von Images (Up-/Download)"
+            ]
+          ]
+        },
+        {
+          "merke": "Docker Compose definiert Mehrcontainer-Anwendungen in YAML und startet/stoppt alle Dienste mit einem Befehl (docker-compose up/down)."
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "infrastructure-as-code-iac": {
+      "titel": "Infrastructure as Code (IaC)",
+      "aliase": [
+        "IaC",
+        "Infrastructure as Code"
+      ],
+      "inhalt": [
+        "Idee: Infrastruktur (Rechenkapazität, Netzwerk, Speicher, Zugänge) wie Software behandeln – versionieren, reviewen, automatisch ausrollen, reproduzierbar neu erstellen.",
+        "Kernkonzepte:",
+        "- deklarative Provisionierung: Was existiert? (VMs, Netze, Datenbanken)",
+        "- automatisierte Konfiguration: Wie ist es eingestellt?",
+        {
+          "merke": "Motiviert dadurch, dass Infrastruktur sich ständig ändert (Skalierung, Security-Patches, Recovery) und manuelle Hotfixes zu inkonsistenten, teuren Zuständen führen."
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "ci-cd-pipeline": {
+      "titel": "CI/CD-Pipeline",
+      "aliase": [
+        "Pipeline"
+      ],
+      "inhalt": [
+        "Automatisierte Schrittfolge von Checkout über Build und Tests bis zum Deployment. Schlägt ein Schritt fehl, gilt der Build als 'kaputt'.",
+        {
+          "schritte": [
+            "Checkout Repository",
+            "Build (nur einmal bauen)",
+            "Unit-/Integrationstests",
+            "Test-Deployment",
+            "E2E-Tests",
+            "Deploy to Staging",
+            "(manuell oder automatisch) Deploy to Prod"
+          ]
+        },
+        {
+          "merke": "Teams legen selbst fest, welche Fehler den Build auf 'rot' setzen (teils zusätzlich 'gelb' für unkritische). In der Praxis meint 'CI/CD' oft genau diese Pipeline."
+        },
+        {
+          "hinweis": "Quelle: Continuous Integration and Delivery (Kapitel 21)"
+        }
+      ]
+    },
+    "cia-triade": {
+      "titel": "CIA-Triade",
+      "aliase": [
+        "CIA",
+        "CIA triad"
+      ],
+      "inhalt": [
+        "Die drei wichtigsten Schutzziele der IT-Sicherheit:",
+        {
+          "tabelle": [
+            [
+              "Ziel",
+              "Bedeutung"
+            ],
+            [
+              "Confidentiality (Vertraulichkeit)",
+              "nur Berechtigte sehen die Daten"
+            ],
+            [
+              "Integrity (Integrität)",
+              "Daten sind korrekt und unverändert"
+            ],
+            [
+              "Availability (Verfügbarkeit)",
+              "das System ist erreichbar/nutzbar"
+            ]
+          ]
+        },
+        {
+          "beispiel": "Ein Datenleck verletzt Confidentiality, manipulierte DB-Einträge die Integrity, eine DDoS-Attacke die Availability."
+        },
+        {
+          "merke": "IT-Security (NIST): Schutz zur Wahrung von Integrität, Verfügbarkeit und Vertraulichkeit von Systemressourcen."
+        },
+        {
+          "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+        }
+      ]
+    },
+    "owasp-top-ten": {
+      "titel": "OWASP Top Ten",
+      "aliase": [
+        "OWASP",
+        "OWASP Top 10"
+      ],
+      "inhalt": [
+        "Vom OWASP (Open Worldwide Application Security Project, Non-Profit) alle paar Jahre veröffentlichte Liste der zehn häufigsten Sicherheitsrisiken in Webanwendungen.",
+        "OWASP Top Ten 2025:",
+        "- Broken Access Control, Security Misconfiguration, Software Supply Chain Failures, Cryptographic Failures, Injection",
+        "- Insecure Design, Authentication Failures, Software/Data Integrity Failures, Logging & Alerting Failures, Mishandling of Exceptional Conditions",
+        {
+          "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+        }
+      ]
+    },
+    "idor": {
+      "titel": "IDOR",
+      "aliase": [
+        "Insecure Direct Object Reference"
+      ],
+      "inhalt": [
+        "Insecure Direct Object Reference – eine Form von Broken Access Control: Eine Anwendung referenziert Objekte direkt über vom Nutzer manipulierbare IDs, ohne die Zugriffsberechtigung zu prüfen.",
+        {
+          "beispiel": "GET .../data-export/21378 – durch Hochzählen der User-ID (21377) ließen sich fremde Nutzerdaten (E-Mail, Therapieprogramm, Selbsttest) abrufen (Fall Novego)."
+        },
+        {
+          "merke": "Abhilfe: serverseitige Autorisierungsprüfung bei jedem Zugriff – nicht nur die Kenntnis der ID voraussetzen."
+        },
+        {
+          "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+        }
+      ]
+    },
+    "cross-site-scripting-xss": {
+      "titel": "Cross-Site-Scripting (XSS)",
+      "aliase": [
+        "XSS"
+      ],
+      "inhalt": [
+        "Schwachstelle, bei der Nutzereingaben so in die Anwendung gelangen, dass ein Angreifer beliebige Skripte im Browser des Opfers ausführen kann. Betrifft alle nutzergesteuerten Daten (URL-Parameter, Body, Header, Cookies).",
+        {
+          "code": "<script>alert(document.cookie);</script>",
+          "label": "Stored-XSS-Payload",
+          "lang": "javascript"
+        },
+        {
+          "beispiel": "Stored XSS: Ein Angreifer speichert ein Skript als 'Lieblingstier'; beim Anzeigen des Profils läuft es im Browser anderer Nutzer und stiehlt z.B. die Session-Cookie."
+        },
+        {
+          "merke": "Abhilfe: kontextgerechtes Ausgabe-Encoding (Escaping) und Eingabevalidierung; Nutzereingaben nie ungeprüft als HTML/JS interpretieren."
+        },
+        {
+          "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+        }
+      ]
+    },
+    "race-condition": {
+      "titel": "Race Condition",
+      "aliase": [
+        "Web Race Condition",
+        "Race-Condition"
+      ],
+      "bedeutungen": [
+        {
+          "fach": null,
+          "inhalt": [
+            "Sicherheitsproblem (Insecure Design), das Wettläufe zwischen sicherheitsrelevanten Prozessschritten ausnutzt – z.B. beim Einlösen eines Gutscheins, der OTP-Nutzung, einem Geldtransfer oder der Registrierung. Netzwerk-Latenz/Jitter erzeugen ausnutzbare Zeitfenster.",
+            {
+              "beispiel": "Bonify (2023): In einer Microservice-Registrierung (Nutzer als 'validated' flaggen) ließ sich durch eine zeitlich geschickte Namensänderung der Validierungsschritt austricksen."
+            },
+            {
+              "merke": "Abhilfe: atomare Operationen, Sperren/Transaktionen, idempotente und serverseitig konsistent geprüfte Abläufe."
+            },
+            {
+              "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+            }
+          ]
+        },
+        {
+          "fach": "Better Developers",
+          "inhalt": [
+            "Bei nebenläufiger Programmierung: Zwei Abläufe greifen ohne Absprache auf dieselben Daten zu, und das Ergebnis hängt davon ab, wer zuerst drankommt. Der Fehler tritt selten und schwer wiederholbar auf – genau das macht ihn so unangenehm.",
+            {
+              "code": "zaehler = 0\n\ndef hochzaehlen():\n    global zaehler\n    for _ in range(100_000):\n        zaehler += 1        # lesen, addieren, schreiben – drei Schritte!",
+              "label": "zwei Threads darauf ergeben weniger als 200 000",
+              "lang": "python"
+            },
+            "Die Ursache: `zaehler += 1` ist keine unteilbare Handlung. Zwischen Lesen und Zurückschreiben kann der andere Thread denselben alten Wert lesen – eine der beiden Erhöhungen geht verloren.",
+            {
+              "schritte": [
+                "**Sperre** (`threading.Lock`): Der kritische Abschnitt wird von genau einem Thread zugleich betreten.",
+                "**Warteschlange** (`queue.Queue`): Daten werden übergeben statt geteilt – der übliche und einfachere Weg.",
+                "**Nichts teilen:** eigene Prozesse mit eigenem Speicher."
+              ]
+            },
+            {
+              "achtung": "Der GIL schützt davor **nicht**. Er sorgt nur dafür, dass immer ein Thread zugleich Bytecode ausführt – umgeschaltet wird trotzdem, und zwar auch mitten in einer solchen Dreierfolge."
+            }
+          ],
+          "kapitel": [
+            146
+          ]
+        }
+      ]
+    },
+    "serverseitige-input-validation": {
+      "titel": "Serverseitige Input-Validation",
+      "aliase": [
+        "Input-Validation",
+        "Eingabevalidierung"
+      ],
+      "inhalt": [
+        "Jede Nutzereingabe muss serverseitig im Backend validiert werden, bevor sie verarbeitet wird – ein zentraler Bestandteil von Client-Server-Architekturen.",
+        {
+          "merke": "OWASP: 'Input validation must be implemented on the server-side before any data is processed by an application's functions.' Validierung im Frontend dient nur der Usability, nicht der Sicherheit (Best Practice: beides, aber Backend ist Pflicht)."
+        },
+        {
+          "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+        }
+      ]
+    },
+    "security-tests": {
+      "titel": "Security-Tests",
+      "aliase": [
+        "Security Testing"
+      ],
+      "inhalt": [
+        "Verschiedene Testarten für Sicherheit – mit unterschiedlichen Stärken, daher zu kombinieren:",
+        {
+          "tabelle": [
+            [
+              "Art",
+              "prüft"
+            ],
+            [
+              "SAST",
+              "statisch die Codebasis auf Schwachstellen"
+            ],
+            [
+              "DAST",
+              "die laufende Anwendung"
+            ],
+            [
+              "Misuse Cases",
+              "selbstgeschriebene Tests für unerwünschtes Verhalten"
+            ],
+            [
+              "Penetration Test",
+              "manuell aus Angreiferperspektive (oft extern)"
+            ],
+            [
+              "Fuzzer",
+              "Schnittstellen mit randomisierten Inputs"
+            ]
+          ]
+        },
+        {
+          "merke": "Keine Testart deckt alle OWASP-Kategorien ab – z.B. findet SAST Injection, aber kein Insecure Design. Ergänzend: Supply-Chain-Security (z.B. Dependency Track, SBOMs)."
+        },
+        {
+          "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+        }
+      ]
+    },
+    "secure-coding-principles": {
+      "titel": "Secure Coding Principles",
+      "aliase": [
+        "Secure Coding"
+      ],
+      "inhalt": [
+        "Grundprinzipien für sichere Implementierung, möglichst vor der ersten Codezeile festzulegen:",
+        "- Defense in Depth (mehrere Schutzschichten)",
+        "- Secure Default (sichere Voreinstellungen)",
+        "- Principle of Least Privilege (minimale Rechte)",
+        "- Never trust user input",
+        "- No security by obscurity",
+        {
+          "merke": "Leitidee: Normale Entwicklung denkt erwartete Eingabe → erwartete Ausgabe; Security denkt unerwartete Eingabe → keine unerwartete Ausgabe."
+        },
+        {
+          "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+        }
+      ]
+    },
+    "threat-modeling": {
+      "titel": "Threat Modeling",
+      "aliase": [
+        "Bedrohungsmodellierung",
+        "Threat Model",
+        "Bedrohungsmodell"
+      ],
+      "inhalt": [
+        "Strukturierte Analyse (idealerweise früh im Design) potenzieller Angreifer und der Schwachstellen, die sie ausnutzen könnten. Man definiert Trust Boundaries und identifiziert Stellen mit besonderem Schutzbedarf.",
+        {
+          "merke": "Ergebnis: Sicherheitsanforderungen werden explizit gemacht und ins Backlog/Wiki aufgenommen. Sicherheitsentscheidungen müssen oft früh getroffen werden, da grundlegendes Design später schwer änderbar ist (wie bei Bugs: je früher, desto günstiger)."
+        },
+        {
+          "hinweis": "Quelle: Secure Software Engineering (Kapitel 22)"
+        }
+      ]
+    },
+    "single-responsibility-srp": {
+      "titel": "Single Responsibility (SRP)",
+      "aliase": [
+        "SRP",
+        "Single-Responsibility-Prinzip"
+      ],
+      "inhalt": [
+        "Single-Responsibility-Prinzip: Jedes Modul, jede Klasse und jede Funktion soll genau eine Verantwortlichkeit tragen – also nur einen Grund zur Änderung haben.",
+        "Effekt:",
+        "- robust gegenüber zukünftigen Änderungen (lokalisiert an einem Ort)",
+        "- einfacheres Verständnis der Verantwortung",
+        {
+          "merke": "Eng verwandt mit Responsibility-Driven Design. Verstöße entstehen z.B., wenn eine Klasse zusätzlich E-Mails versendet oder loggt."
+        },
+        {
+          "hinweis": "Quelle: SOLID-Prinzipien (Kapitel 23)"
+        }
+      ]
+    },
+    "open-closed-ocp": {
+      "titel": "Open-Closed (OCP)",
+      "aliase": [
+        "OCP",
+        "Open-Closed-Prinzip"
+      ],
+      "inhalt": [
+        "Open-Closed-Prinzip: Software-Entitäten (Module, Klassen, Funktionen) sollten offen für Erweiterungen, aber geschlossen für Modifikationen sein. Neues Verhalten wird hinzugefügt, ohne bestehenden Code zu ändern.",
+        "- z.B. Erweiterung durch Vererbung/Polymorphie (Strategy) statt Eingriff in vorhandenen Code",
+        "- eine Klasse ist von anderen nutzbar, ohne sie verändern zu müssen (Information Hiding)",
+        {
+          "hinweis": "Quelle: SOLID-Prinzipien (Kapitel 23)"
+        }
+      ]
+    },
+    "liskov-substitution-lsp": {
+      "titel": "Liskov Substitution (LSP)",
+      "aliase": [
+        "LSP",
+        "Liskov-Substitutionsprinzip"
+      ],
+      "inhalt": [
+        "Liskov-Substitution: Jedes Objekt eines Subtyps S muss überall anstelle eines Objekts des Obertyps T einsetzbar sein, ohne dass sich das Verhalten des Programms (Korrektheit, Performance) ändert (strong behavioral subtyping).",
+        {
+          "merke": "Garantiert semantische Interoperabilität in einer Typhierarchie. Verstoß: eine Unterklasse überschreibt eine Methode so, dass sie die Zusicherungen des Obertyps verletzt."
+        },
+        {
+          "hinweis": "Quelle: SOLID-Prinzipien (Kapitel 23)"
+        }
+      ]
+    },
+    "interface-segregation-isp": {
+      "titel": "Interface Segregation (ISP)",
+      "aliase": [
+        "ISP",
+        "Interface-Segregation-Prinzip"
+      ],
+      "inhalt": [
+        "Interface-Segregation: Kein Client soll gezwungen sein, von Methoden abzuhängen, die er nicht nutzt. Große Interfaces werden in mehrere kleine aufgeteilt, sodass Clients nur die tatsächlich benötigten Teile implementieren.",
+        "Effekt:",
+        "- kleinere, leichter wartbare und refaktorierbare Systeme",
+        "- Klassen kennen nur die für sie relevanten Methoden → höhere Kohäsion",
+        {
+          "hinweis": "Quelle: SOLID-Prinzipien (Kapitel 23)"
+        }
+      ]
+    },
+    "dependency-inversion-dip": {
+      "titel": "Dependency Inversion (DIP)",
+      "aliase": [
+        "DIP",
+        "Dependency-Inversion-Prinzip"
+      ],
+      "inhalt": [
+        "Dependency-Inversion: Module höherer Ebenen sollen nicht von Modulen unterer Ebenen abhängen, sondern beide von Abstraktionen. Abstraktionen sollen nicht von Details abhängen, sondern umgekehrt.",
+        {
+          "code": "// statt: Schalter hält eine konkrete Lampe\ninterface SchalterClient { void anschalten(); void ausschalten(); }\nclass Lampe implements SchalterClient { ... }\nclass Schalter { Schalter(SchalterClient client) { ... } }",
+          "label": "DIP (Java)",
+          "lang": "java"
+        },
+        {
+          "merke": "Effekt: geringere Kopplung, keine zyklischen Abhängigkeiten. Beispiel: Der Schalter steuert über ein Interface beliebige Clients statt direkt eine Lampe."
+        },
+        {
+          "hinweis": "Quelle: SOLID-Prinzipien (Kapitel 23)"
+        }
+      ]
+    },
+    "beispiel-ocp-verstoss": {
+      "titel": "Beispiel OCP-Verstoß",
+      "aliase": [],
+      "inhalt": [
+        "Szenario (Ticket-Flatrate-App): Die Preisberechnung unterscheidet die Preisstufen (ÖPNV, Regional, Fernverkehr) über wachsende if/else- bzw. switch-Ketten. Später sollen weitere Stufen hinzukommen.",
+        {
+          "achtung": "Verstoß gegen OCP: Jede neue Preisstufe erfordert eine Änderung am bestehenden Code (die if/else-Kette wächst)."
+        },
+        {
+          "merke": "Lösung: Polymorphie/Strategy – je Preisstufe eine Klasse mit gemeinsamer Schnittstelle; neue Stufen werden ergänzt, ohne bestehenden Code zu ändern."
+        },
+        {
+          "hinweis": "Quelle: SOLID-Prinzipien (Kapitel 23)"
+        }
+      ]
+    },
+    "beispiel-srp-verstoss": {
+      "titel": "Beispiel SRP-Verstoß",
+      "aliase": [],
+      "inhalt": [
+        "Szenario (Ticket-Flatrate-App): Die Abbuchungsklasse versendet zusätzlich Bestätigungs-E-Mails und schreibt ein Log über alle Abbuchungen.",
+        {
+          "achtung": "Verstoß gegen SRP: Die Klasse trägt mehrere Verantwortlichkeiten (Abbuchung + Benachrichtigung + Logging) und hat damit mehrere Gründe zur Änderung."
+        },
+        {
+          "merke": "Lösung: Verantwortlichkeiten trennen – eigene Klassen für E-Mail-Versand und Logging, die von der Abbuchung genutzt werden."
+        },
+        {
+          "hinweis": "Quelle: SOLID-Prinzipien (Kapitel 23)"
+        }
+      ]
+    },
+    "beispiel-lsp-verstoss": {
+      "titel": "Beispiel LSP-Verstoß",
+      "aliase": [],
+      "inhalt": [
+        "Szenario (Ticket-Flatrate-App): Reduktionsberechtigte Nutzer (Studierende, Senioren) erhalten Rabatte – aber Fernverkehrtickets behalten den vollen Preis. Eine Rabatt-Unterklasse überschreibt getPreis() so, dass sie sich nicht wie der Obertyp verhält.",
+        {
+          "achtung": "Verstoß gegen LSP: Die Unterklasse liefert in einem Kontext, in dem der Obertyp erwartet wird, ein unerwartetes Ergebnis und verletzt dessen Zusicherungen."
+        },
+        {
+          "merke": "Lösung: Die Hierarchie so entwerfen, dass Untertypen die Erwartungen an den Obertyp erfüllen (Rabattlogik nicht über substituierbare Subtypen erzwingen)."
+        },
+        {
+          "hinweis": "Quelle: SOLID-Prinzipien (Kapitel 23)"
+        }
+      ]
+    },
+    "git": {
+      "titel": "Git",
+      "aliase": [],
+      "inhalt": [
+        "Kostenfreies, verteiltes Open-Source-Versionskontrollsystem und Standard in der Softwareentwicklung. Git speichert Schnappschüsse des Projekts (Commits), auf die später zurückgegriffen werden kann.",
+        "- Änderungen werden zunächst im lokalen Repository vorgenommen und können in einem Remote-Repository zusammengeführt werden",
+        "- geänderte Dateien werden erst in der Staging Area abgelegt, dann committet",
+        {
+          "merke": "Typischer Ablauf: Working Directory → (git add) Staging Area → (git commit) lokales Repository → (git push) Remote (origin)."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "commit": {
+      "titel": "Commit",
+      "aliase": [],
+      "inhalt": [
+        "Ein Commit ist ein Schnappschuss des Projekts, der im Repository gespeichert wird und alle Änderungen seit dem letzten Commit enthält (z.B. Bug-Fixes, Features, Cleanup).",
+        "- gekennzeichnet durch einen eindeutigen Hash und eine Commit Message; vermerkt zudem Autor (Name, E-Mail) und Timestamp",
+        "- alle Commits sind in der History einsehbar (git log), auf frühere kann zurückgegriffen werden",
+        {
+          "merke": "Best Practices: kurze, klare Commit Message (Details im Body, z.B. Conventional Commits); ein Commit = eine logische Einheit; keine halbfertigen Commits."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "grundbefehle": {
+      "titel": "Grundbefehle",
+      "aliase": [
+        "Git-Grundbefehle",
+        "Git-Befehle"
+      ],
+      "inhalt": [
+        "Die wichtigsten Git-Befehle:",
+        {
+          "tabelle": [
+            [
+              "Befehl",
+              "Wirkung"
+            ],
+            [
+              "git init / clone",
+              "Repository anlegen / Remote-Kopie erstellen"
+            ],
+            [
+              "git status / diff",
+              "Änderungen im Working Directory anzeigen"
+            ],
+            [
+              "git add <datei>",
+              "Datei in die Staging Area aufnehmen (git add .)"
+            ],
+            [
+              "git commit -m \"...\"",
+              "Commit mit Staging-Inhalt erstellen"
+            ],
+            [
+              "git log",
+              "History anzeigen (--oneline, --graph)"
+            ],
+            [
+              "git pull / push origin <branch>",
+              "Änderungen holen / veröffentlichen"
+            ]
+          ]
+        },
+        {
+          "merke": ".gitignore listet Dateien/Verzeichnisse, die Git nicht tracken soll. Remote-Standardname: origin; Zugriff besser per SSH-Key."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "merge-vs-rebase": {
+      "titel": "Merge vs. Rebase",
+      "aliase": [
+        "Rebase"
+      ],
+      "inhalt": [
+        "Zwei Wege, Änderungen zwischen Branches zusammenzuführen:",
+        {
+          "tabelle": [
+            [
+              "Aspekt",
+              "Merge",
+              "Rebase"
+            ],
+            [
+              "Vorgehen",
+              "fügt Branches in einem neuen Merge-Commit (M) zusammen",
+              "setzt den Startpunkt des Branches um"
+            ],
+            [
+              "History",
+              "bleibt erhalten ('preserves history')",
+              "wird umgeschrieben ('rewrites history')"
+            ],
+            [
+              "geeignet für",
+              "main mit Änderungen anderer Branches aktualisieren",
+              "kurzlebige Feature-Branches mit main aktualisieren"
+            ]
+          ]
+        },
+        {
+          "merke": "Rebase ersetzt alte Commits durch neue mit gleichem Inhalt – die History wird linearer, aber verändert."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "branch--strategien": {
+      "titel": "Branch & Strategien",
+      "aliase": [
+        "Branch",
+        "Branching-Strategie"
+      ],
+      "inhalt": [
+        "Ein Branch ist ein unabhängiger Arbeitsbereich im Projekt: Neue Commits gehören zunächst nur zum aktuellen Branch. Ein Repository startet mit main/master; weitere Branches erlauben Änderungen, ohne main zu beeinflussen.",
+        {
+          "tabelle": [
+            [
+              "Strategie",
+              "Idee"
+            ],
+            [
+              "Trunk-Based Development",
+              "überwiegend direkt auf main"
+            ],
+            [
+              "Feature-Branches",
+              "Features/Bugfixes in kurzlebigen Branches, dann nach main mergen"
+            ],
+            [
+              "Git Flow",
+              "zusätzlicher develop-Branch; main = stabile Release-Version"
+            ]
+          ]
+        },
+        {
+          "merke": "Befehle: git branch (anzeigen/anlegen), git checkout -b <name> (anlegen+wechseln), git merge <name>, git branch -d <name>."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "rückgängig-machen": {
+      "titel": "Rückgängig machen",
+      "aliase": [
+        "git revert",
+        "git restore"
+      ],
+      "inhalt": [
+        "Git-Befehle, um Änderungen zurückzunehmen:",
+        {
+          "tabelle": [
+            [
+              "Befehl",
+              "Wirkung"
+            ],
+            [
+              "git restore <datei>",
+              "ungestagte Änderungen an einer Datei verwerfen"
+            ],
+            [
+              "git restore --staged <datei>",
+              "Datei aus der Staging Area nehmen"
+            ],
+            [
+              "git revert <hash>",
+              "neuen Commit erstellen, der einen früheren Commit rückgängig macht"
+            ],
+            [
+              "git blame <datei>",
+              "zeigt, welcher Commit jede Zeile zuletzt geändert hat"
+            ]
+          ]
+        },
+        {
+          "merke": "revert ist sicher für bereits veröffentlichte Commits: Es schreibt die History nicht um, sondern fügt einen Gegen-Commit hinzu."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "spring-boot": {
+      "titel": "Spring Boot",
+      "aliase": [
+        "Spring"
+      ],
+      "inhalt": [
+        "Erweiterung des Java-Frameworks Spring zur Entwicklung von Web-Anwendungen und Microservices. Spring Boot vereinfacht die Erstellung durch automatische Konfiguration und reduziert Boilerplate-Code.",
+        "Typische 3-Schichten-API-Struktur:",
+        {
+          "tabelle": [
+            [
+              "Schicht",
+              "Aufgabe"
+            ],
+            [
+              "RestController",
+              "Endpunkt, per URL aufrufbar"
+            ],
+            [
+              "Service",
+              "Business-Logik, verarbeitet Anfragen"
+            ],
+            [
+              "Repository",
+              "Data-Access-Layer, Verbindung zur Datenbank"
+            ]
+          ]
+        },
+        {
+          "merke": "Persistente Objekte heißen Models (Entities). Maven-Projekt: pom.xml (Dependencies), application.properties, <Name>Application.java (main)."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "rest-http-methoden": {
+      "titel": "REST / HTTP-Methoden",
+      "aliase": [
+        "HTTP-Methoden",
+        "REST"
+      ],
+      "inhalt": [
+        "Spring-Boot-APIs stützen sich auf das HTTP-Protokoll. Die wichtigsten Methoden:",
+        {
+          "tabelle": [
+            [
+              "Methode",
+              "Zweck"
+            ],
+            [
+              "GET",
+              "Ressource abrufen (Lesen)"
+            ],
+            [
+              "POST",
+              "Daten senden / Ressource erstellen (nicht idempotent)"
+            ],
+            [
+              "PUT",
+              "Ressource vollständig ersetzen/erstellen (idempotent)"
+            ],
+            [
+              "PATCH",
+              "Ressource teilweise aktualisieren"
+            ],
+            [
+              "DELETE",
+              "Ressource löschen"
+            ]
+          ]
+        },
+        {
+          "merke": "PUT ist idempotent (mehrfacher Aufruf = einmaliger Effekt), POST nicht (erzeugt jedes Mal neu). Antworten tragen Status-Codes: 2xx Erfolg, 4xx Client-Fehler, 5xx Server-Fehler; Body meist JSON."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "zentrale-spring-annotationen": {
+      "titel": "Zentrale Spring-Annotationen",
+      "aliase": [
+        "Spring-Annotationen"
+      ],
+      "inhalt": [
+        "Annotationen steuern in Spring Boot die Verwendung von Klassen, Methoden und Attributen:",
+        {
+          "tabelle": [
+            [
+              "Annotation",
+              "Funktion"
+            ],
+            [
+              "@SpringBootApplication",
+              "Startpunkt der Anwendung"
+            ],
+            [
+              "@RestController",
+              "Klasse als REST-Controller"
+            ],
+            [
+              "@RequestMapping(\"/...\")",
+              "Basis-Adresse des Controllers"
+            ],
+            [
+              "@GetMapping / @PostMapping / ...",
+              "Methode als Endpunkt der jeweiligen HTTP-Methode"
+            ],
+            [
+              "@RequestBody / @RequestParam / @PathVariable",
+              "komplexe Objekte / einfache Werte / URL-Parameter"
+            ],
+            [
+              "@Service / @Repository",
+              "Klasse als Service / Interface als Repository"
+            ],
+            [
+              "@Entity / @Id / @Table",
+              "Model / Primärschlüssel / Tabellenname"
+            ]
+          ]
+        },
+        {
+          "merke": "@Autowired: Dependency Injection (automatisches Bereitstellen von Objekten). @Data (Lombok) generiert Getter/Setter/Konstruktor."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "data-transfer-object-dto": {
+      "titel": "Data Transfer Object (DTO)",
+      "aliase": [
+        "DTO"
+      ],
+      "inhalt": [
+        "Ein DTO ist ein Objekt zum Datenaustausch zwischen Schichten bzw. zwischen aufrufender Anwendung und Endpunkt. Damit lassen sich die geforderten/zurückgegebenen Daten eines Endpunkts auf das Nötigste reduzieren oder mehrere Parameter bündeln.",
+        {
+          "beispiel": "UserCreationDTO mit nur username und password – die ID wird serverseitig vergeben (z.B. @GeneratedValue), statt sie vom Client zu verlangen."
+        },
+        {
+          "merke": "Trennt die externe API-Sicht vom internen Model (Entity) und vermeidet, dass Clients vollständige Entitäten kennen müssen."
+        },
+        {
+          "hinweis": "Quelle: Git und Spring Boot (Kapitel 24)"
+        }
+      ]
+    },
+    "integrationstest": {
+      "titel": "Integrationstest",
+      "aliase": [
+        "Integration Test"
+      ],
+      "inhalt": [
+        "Ein Integrationstest prüft das Zusammenspiel mehrerer Module als Gruppe - die zweite Teststufe zwischen Unit-Test (einzelne Module) und System-Test (Gesamtsystem). Getestet wird Black-Box gegen die Schnittstellen: Stimmen Aufrufe, Datenflüsse und das Verhalten der Komponenten-Kombination?",
+        "Zwei Integrationsstrategien:",
+        {
+          "tabelle": [
+            [
+              "Strategie",
+              "Vorgehen",
+              "Vorteile",
+              "Hilfskonstrukte"
+            ],
+            [
+              "Top-Down",
+              "von den obersten Modulen abwärts integrieren",
+              "Gesamtsystem früh im Blick; ganze Use Cases/Abläufe und Prozesse testbar",
+              "Stubs emulieren noch fehlende untere Module"
+            ],
+            [
+              "Bottom-Up",
+              "von den untersten Modulen aufwärts integrieren",
+              "Fehler leichter zu lokalisieren; Fokus auf komplizierte Modul-Kombinationen",
+              "Treiber (Driver) emulieren obere Module"
+            ]
+          ]
+        },
+        {
+          "beispiel": "Im V-Modell steht der Integrationstest der Design-Phase gegenüber: Er verifiziert, dass die Komponenteninteraktion dem Entwurf entspricht."
+        },
+        {
+          "merke": "Die Fehlerfundrate liegt beim Integrationstest bei etwa 35% - höher als beim Unit-Test (~30%), niedriger als beim System-Test (~40%). In der CI/CD-Pipeline laufen Integrationstests automatisiert bei jedem Commit."
+        },
+        "Siehe auch die Übersicht aller Teststufen (Unit, Integration, System, Acceptance).",
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    },
+    "system-test": {
+      "titel": "System-Test",
+      "aliase": [
+        "Systemtest",
+        "System Test"
+      ],
+      "inhalt": [
+        "Der System-Test prüft das gesamte, fertig integrierte System gegen die Anforderungen - die dritte Teststufe nach Unit- und Integrationstest. Getestet wird Black-Box aus Nutzersicht, oft durch ein separates Test-Team, das die Software anders benutzt als die Entwickler und so alternative Nutzungen aufdeckt.",
+        "Prüfgegenstand:",
+        "- funktionale Anforderungen: verhält sich das Gesamtsystem gemäß Spezifikation?",
+        "- nicht-funktionale Anforderungen: Performance, Last, Sicherheit, Benutzbarkeit",
+        "- End-to-End-Abläufe über alle Komponenten hinweg (inkl. echter Infrastruktur statt Stubs/Mocks)",
+        {
+          "beispiel": "Nach dem System-Test folgt der Acceptance-Test: Der Kunde prüft mit echten Daten (Alpha-/Beta-Test), ob alle Anforderungen erfüllt sind."
+        },
+        {
+          "merke": "Die Fehlerfundrate steigt mit der Teststufe - beim System-Test liegt sie bei etwa 40% (Unit ~30%, Integration ~35%, Beta bis ~75%)."
+        },
+        "Siehe auch die Übersicht aller Teststufen (Unit, Integration, System, Acceptance).",
+        {
+          "hinweis": "Quelle: Testing (Kapitel 20)"
+        }
+      ]
+    }
+  }
+}

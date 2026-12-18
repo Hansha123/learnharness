@@ -1,0 +1,221 @@
+# Spring Boot
+
+## Inhaltsverzeichnis
+ 
+- [Spring Boot](#spring-boot)
+	- [Inhaltsverzeichnis](#inhaltsverzeichnis)
+	- [Was ist Spring?](#was-ist-spring)
+	- [APIs](#apis)
+	- [Spring Boot API-Struktur](#spring-boot-api-struktur)
+	- [Projekterstellung](#projekterstellung)
+	- [Ordnerstruktur](#ordnerstruktur)
+	- [HelloWorld](#helloworld)
+	- [Aufbau einer Beispiel-API](#aufbau-einer-beispiel-api)
+	- [Verwendung von DTOs](#verwendung-von-dtos)
+	- [API-Testing](#api-testing)
+	- [Wichtigste Annotationen](#wichtigste-annotationen)
+
+## Was ist Spring?
+Spring ist ein kostenfreies Open-Source Framework für Java, das vorrangig für die Entwicklung von Web-Applikationen und Microservices genutzt wird. Neben seinen Grundfunktionen bietet Spring zahlreiche Extensionen, zu denen unter anderem auch Spring Boot zählt. Spring Boot vereinfacht die Erstellung von Anwendungen durch automatisierte Konfiguration und eine damit einhergehende Reduktion von Boilerplate-Code.
+
+## APIs
+Eine der zentralen Funktionen von Spring Boot ist das Erstellen von APIs, also von Endpunkten, die die Kommunikation zwischen, unter anderem, Backend und Frontend ermöglichen.
+Dafür stützt sich Spring Boot auf das HTTP-Protokoll, welches verschiedene Arten von Anfragen definiert. Zu den wichtigsten Methoden zählen dabei:
+
+| Methode | Zweck                                                         | Typische Verwendung         | Beispiel                                         |
+| ------- | ------------------------------------------------------------- | --------------------------- | ------------------------------------------------ |
+| GET     | Abrufen einer Ressource                                       | Lesen von Daten             | Webseite aufrufen                                |
+| POST    | Vorgänge mit wechselndem Ergebnis, die Eingabedaten erfordern | Senden von Daten            | Login-Authentifizierung, neuen Account erstellen |
+| PUT     | Ersetzen und Erstellen einer Ressource                        | Vollständige Aktualisierung | Accountdaten vollständig überschreiben           |
+| PATCH   | Modifikation einer Ressource                                  | Teilweise Aktualisierung    | Passwort ändern                                  |
+| DELETE  | Entfernen einer Ressource                                     | Löschen von Daten           | Account löschen                                  |
+
+Das heißt beispielsweise, mit POST können Daten zur Erstellung eines Objektes übergeben werden, welches dann über PUT überschrieben oder PATCH teilweise aktualisiert werden kann. Mittels GET-Anfragen kann man sich Informationen zum Objekt ausgeben lassen und es über DELETE löschen.
+
+"Der Unterschied zwischen PUT und POST besteht darin, dass PUT idempotent ist: Ein einmaliger Aufruf unterscheidet sich nicht von mehreren aufeinanderfolgenden Aufrufen (es gibt keine Nebenwirkungen)." [übersetzt von den [HTTP Docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods/PUT)]. Ein POST-Aufruf zur Account Erstellung würde also bei mehrmaligem Aufruf immer wieder einen neuen Account mit gleichen Daten erzeugen, während ein PUT-Aufruf immer wieder den gleichen Account im ersten Versuch erstellt und danach immer wieder komplett überschreibt.
+
+Antworten auf eine Anfrage werden dabei mit einem HTTP-Status-Code versehen. Erfolgreiche Anfragen werden standardmäßig mit dem Code 200 (OK) beantwortet, fehlerhafte Anfragen z.B. mit Code 400 (Bad Request), 404 (Not Found), oder 500 (Internal Server Error). Es gibt grundlegend fünf Arten von Response Codes: Informierend (100 – 199), erfolgreich (200 – 299), weiterleitend (300 – 399), Client Fehler (400 – 499), Server Fehler (500 – 599). Die genauen Codes und Ihre Bedeutung finden sich in den [HTTP Docs von Mozilla](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status).
+
+Ein- und Ausgabeparameter einer HTTP-API werden üblicherweise im JSON-Format im Nachrichtentext (Body) der Anfrage bzw. Antwort übergeben.
+
+## 	Spring Boot API-Struktur
+Vor der Erstellung einer API ist es zunächst einmal wichtig, die grundlegende Struktur einer API in Spring Boot zu kennen.
+Meist besteht diese aus drei Schichten:
+- **RestController** - Endpunkt, der über URL aufgerufen werden kann
+- **Service** - Business Logic Layer, Verarbeitung der Anfragen
+- **Repository** - Data Access Layer, Verbindung zur Datenbank
+
+Bei Aufruf einer API über den RestController leitet dieser die Anfrage an den zuständigen Service weiter, welcher sie verarbeitet. Nötige Datenbankzugriffe werden dafür an das Repository weitergeleitet. Nach Abarbeitung der Anfrage gibt der Service das Ergebnis an den RestController zurück, der somit wiederum eine Antwort auf den ursprünglichen API-Aufruf zurückgeben kann.
+
+Objekte / Entitäten, die in der Datenbank gespeichert werden, werden dabei als **Models** bezeichnet.
+
+Außerdem kann es nützlich sein, Data Transfer Objects (**DTO**s) zu definieren, also Objekte, die dem Datenaustausch zwischen den Schichten (oder auch zwischen der aufrufenden Anwendung und dem Endpunkt) dienen.
+
+## Projekterstellung
+Ein neues Spring Boot Projekt kann über den Spring initializr [online](https://start.spring.io/) oder direkt in Visual Studio Code (bei installiertem Spring Boot Extension Pack) erstellt werden.
+
+Für genauere Hinweise zur Projekterstellung, siehe Übungsblatt 6.
+
+Zu den wichtigsten Dateien in einem frisch erstellten Maven-Projekt gehören:
+- pom.xml - Zentrales Konfigurationsdokument des Projektes, in dem u.a. alle benötigten Dependencies definiert sind
+- application.properties - Konfigurationsdatei, die Eigenschaften der Anwendung (Name, verwendeter Port, usw.) definiert
+- \<Name\>Application.java - Startpunkt der Anwendung, main-Methode
+
+## Ordnerstruktur
+Neue API-Endpunkte werden standardmäßig in folgendem Unterverzeichnis angelegt:
+\<artifact\>\/src/main/java/\<package\>/\<artifact\>
+Dabei wird empfohlen, für Controller, Services, Repositories, Models, usw. jeweils ein eigenes Unterverzeichnis anzulegen, also z.B.:
+\<artifact\>\/src/main/java/\<package\>/\<artifact\>/controller
+Für mehr Informationen zur empfohlenen Ordnerstruktur, siehe [hier](https://malshani-wijekoon.medium.com/spring-boot-folder-structure-best-practices-18ef78a81819).
+
+## HelloWorld
+Nun können wir uns in unserem Controller-Verzeichnis einen ersten Hello-World-Endpunkt erstellen. Dieser könnte beispielsweise so aussehen:
+
+```java
+	@RestController
+	@RequestMapping("/hello")
+	public class HelloWorldController {
+		@GetMapping
+		public String hello() {
+			return "Hello World!";
+		}
+	}
+```
+
+Bei diesem HelloWorldController handelt es sich um einen RestController mit exakt einem Endpunkt, in dem eine Anfrage entgegengenommen und direkt beantwortet wird.
+
+Wichtig sind hierbei vor allem die Annotationen, also `@RestController`, `@RequestMapping` und `@GetMapping`. Annotationen sind ein zentraler Bestandteil von Spring Boot, durch die das Framework die Verwendung von Methoden, Klassen und Attributen verwaltet.
+In diesem Beispiel identifiziert `@RestController` die Klasse als Controller, der standardmäßig auf der Adresse unseres Servers, bspw. `http://localhost:8080` (Standard-Port bei lokalem Starten), aufrufbar ist.
+
+Zur Änderung der Adresse dient `@RequestMapping("/hello")`. Diese Annotation definiert einen Adresszusatz, hier `/hello`, durch den unser Controller nun bspw. unter `http://localhost:8080/hello` aufrufbar wäre.
+
+Zuletzt definiert `@GetMapping` einen Endpunkt, der unter der Adresse des Controllers aufrufbar ist und GET-Anfragen mit "Hello World!" beantwortet.
+
+## Aufbau einer Beispiel-API
+
+Als Nächstes wollen wir uns eine API zur Erstellung und Speicherung von User-Objekten erstellen. Dafür ist es als Erstes notwendig, unser Model (die Klasse User) zu definieren.
+
+```java
+	@Entity
+	@Table (name = "user_table")
+   	public class User {
+		@Id
+   		private int id;
+
+   		private String username;
+   		private String password;
+   		
+   		// Getter, Setter, Constructor, ...
+   	}
+```
+
+Bei Usern handelt es sich also um Objekte bestehend aus Nutzernamen, Passwort und ID.
+
+Damit diese persistent in einer Datenbank gespeichert werden können, sind die Annotationen `@Entity`, `@Table` und `@Id` notwendig, die durch die Dependency Spring Data JPA zur Verfügung gestellt werden. `@Entity` kennzeichnet die Klasse als Model und erlaubt es Spring, Objekte vom Typ User automatisch in eine zugehörige Datenbanktabelle zu übertragen. Durch `@Table (name = "user_table")` wird der Name der User-Tabelle in der Datenbank auf den Wert user_table gesetzt. `@Id` wiederum kennzeichnet das nachfolgende Attribut als Primärschlüssel der Tabelle.
+
+Wird statt einer Datenbank bspw. (wie im folgenden Beispiel) eine ArrayList zur Verwaltung der User verwendet, können die Annotationen auch weggelassen werden.
+
+Entsprechend könnte so der zugehörige Controller implementiert werden:
+
+```java
+    @RestController
+    @RequestMapping("/user")
+    public class UserController {
+	    private List<User> users = new ArrayList<>();
+        
+	    @PostMapping
+	    public ResponseEntity<User> createUser (@RequestBody User user) {
+	        users.add(user);
+	    	return ResponseEntity.status(HttpStatus.CREATED).body(user);
+	    }
+    }
+```
+
+Unser UserController besteht aus einem Endpunkt zur User-Erstellung durch POST-Anfragen, gekennzeichnet durch `@PostMapping`. Die zugehörige Datenbank zur Speicherung von User-Objekten wird dabei der Einfachheit halber durch eine ArrayList simuliert.
+
+Der Rückgabetyp der Methode createUser ist `ResponseEntity<User>`. Bei ResponseEntity handelt es sich um eine Klasse des Spring Frameworks, die es uns erlaubt, den genauen Inhalt unserer Antwort auf eine Anfrage zu definieren und so u.a. den zurückgegebenen HTTP-Code festzulegen. In diesem Beispiel wird durch `ResponseEntity.status(HttpStatus.CREATED)` der Code 201 Created statt 200 OK zurückgegeben. Durch `.body(user)` wird zusätzlich zum Status-Code der gespeicherte User im Body der Rückgabe-Nachricht mitgegeben.
+
+Außerdem relevant ist die Annotation `@RequestBody` für den Methodenparameter. Damit wird signalisiert, dass der Endpunkt ein komplexes Objekt, in diesem Fall der Klasse User, als Eingabe benötigt. Dafür werden die eingehenden JSON-Daten durch Spring automatisch in ein passendes Java-Objekt umgewandelt.
+
+## Verwendung von DTOs
+
+In der eben erstellten API muss bei der Kreierung eines Users stets ein vollständiges User-Objekt (also Username, Passwort und ID) als Parameter angegeben werden. Allerdings wäre es weitaus praktischer, wenn man nur das Passwort und den Username selbst festlegen müsste, und die ID automatisch vom System bereitgestellt werden würde.
+
+Dazu eignet sich die Verwendung von Data Transfer Objects (DTOs). Durch diese kann man die geforderten (oder zurückgegeben) Daten eines Endpunktes auf das Notwendigste reduzieren, oder auch eine Menge von Parametern eines Endpunktes zur leichteren Handhabung in Objekt-Form verpacken.
+
+Die DTO-Klasse zur Kreierung neuer User würde also so aussehen: 
+
+```java
+    public class UserCreationDTO {
+	    private String username;
+	    private String password;
+	    
+	    // Getter, Setter, Constructor, ...
+    }
+```
+
+Damit können wir nun die Implementierung des Endpunktes in unserem UserController entsprechend anpassen:
+
+```java
+    @PostMapping
+    public ResponseEntity<User> createUser (@RequestBody UserCreationDTO userCreationDTO) {
+	    User user = new User();
+	    user.setUsername(userCreationDTO.getUsername());
+	    user.setPassword(userCreationDTO.getPassword());
+	    user.setId(users.size() + 1);
+
+	    users.add(user);
+	    return ResponseEntity.status(HttpStatus.CREATED).body(user);
+    }
+```
+
+Ausgehend vom übergebenen UserCreationDTO wird also ein neuer User erstellt, abgespeichert und zurückgegeben.
+
+Username und Passwort werden dem DTO entnommen, die ID in diesem Fall auf die Anzahl gespeicherter User + 1 gesetzt.
+
+Bei angeschlossener Datenbank ist es zudem möglich, die Vergabe von IDs gänzlich vom System verwalten zu lassen, indem man eine weitere Annotation zur Klasse User hinzufügt.
+
+```java
+	@Entity
+	@Table (name = "user_table")
+	public class User {
+		@Id
+		@GeneratedValue(strategy = GenerationType.IDENTITY)
+		private int id;
+
+		private String username;
+		private String password;
+	}
+```
+
+Durch die Annotation `@GeneratedValue(strategy = GenerationType.IDENTITY)` wird bei Speicherung eines neuen User-Objektes in der Datenbank eine automatisch inkrementierte ID erzeugt. Das heißt, der erste User in der Datenbank bekäme die ID 1 zugeordnet, der zweite User die ID 2, usw. Das manuelle Setzen der ID in der Methode `createUser` könnte dann entsprechend weggelassen werden.
+
+## API-Testing
+Zum Testen der zuvor erstellten APIs kann bspw. Swagger OpenAPI genutzt werden. Dabei handelt es sich um eine Dependency, die durch Erweiterung der pom.xml-Datei zum Projekt hinzugefügt werden kann. Swagger bietet uns eine Übersicht aller Endpunkte der Anwendung, in der unter anderem deren Adressen, benötigte Parameter und Rückgaben dargestellt werden und getestet werden können. Neben Testing kann Swagger außerdem zur API-Dokumentation eingesetzt werden.
+
+Für genauere Informationen zur Einbindung und Nutzung von Swagger, siehe [hier](https://www.baeldung.com/spring-rest-openapi-documentation).
+
+## Wichtigste Annotationen
+
+| Annotation              | Layer                    | Scope       | Funktion                                                             |
+| ----------------------- | ------------------------ | ----------- | -------------------------------------------------------------------- |
+| @SpringBootApplication  | Application              | Klasse      | Startpunkt der Anwendung                                             |
+| @RestController         | RestController           | Klasse      | Identifiziert Klasse als RestController                              |
+| @RequestMapping("/...") | RestController           | Klasse      | Setzt Adresse des RestControllers auf \<Serveradresse\>/...          |
+| @Autowired              | RestController & Service | Konstruktur | Dependency Injection, automatisches Bereitstellen benötigter Objekte |
+| @GetMapping             |
+ @PostMapping 
+ @PutMapping 
+ @PatchMapping 
+ @DeleteMapping | RestController           | Methode           | Festlegung der zugehörigen Methode als Endpunkt 
+ Adresse standardmäßig gleich der des zugehörigen Controllers 
+ Durch @GetMapping("/...") erreichbar unter \<RestControllerAdresse\>/... |
+| @RequestBody                                                                          | RestController           | Methodenparameter | Übergabe komplexer Objekte                                                                                                                                                                      |
+| @RequestParam                                                                         | RestController           | Methodenparameter | Übergabe einfacher Werte                                                                                                                                                                        |
+| @PathVariable                                                                         | RestController           | Methodenparameter | Übergabe von Parameter als Teil der URL, gekennzeichnet durch geschweifte Klammern, z.B. @DeleteMapping("/{id}")                                                                                |
+| @Service                                                                              | Service                  | Klasse            | Identifiziert Klasse als Service                                                                                                                                                                |
+| @Repository                                                                           | Repository               | Interface         | Identifiziert Interface als Repository                                                                                                                                                          |
+| @Entity                                                                               | Models                   | Klasse            | Identifiziert Klasse als Model, erlaubt Übertragung in relationale Datenbank                                                                                                                    |
+| @Id                                                                                   | Models                   | Attribut          | Festlegung als Primärschlüssel                                                                                                                                                                  |
+| @Table (name = "..." ) | Models | Klasse | Setzt Namen der Datenbanktabelle des Models auf angegebenen String |
+| @Data                                                                                 | Models & DTOs            | Klasse            | Automatische Generierung von Gettern, Settern und Konstruktor (Benötigte Dependency: Lombok)                                                                                                    |
